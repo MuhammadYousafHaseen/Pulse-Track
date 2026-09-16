@@ -531,7 +531,7 @@ const Page = () => {
             href="/auth/login"
             className="text-green-400 hover:underline"
           >
-            Login
+            Sign In
           </Link>
         </p>
       </div>
