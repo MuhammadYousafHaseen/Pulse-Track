@@ -162,7 +162,7 @@ export default function ContactForm() {
       <div className="flex flex-wrap items-center gap-3 pt-1">
         <Button
           type="submit"
-          className="h-11 cursor-pointer rounded-full bg-gradient-to-r from-blue-600 to-green-500 px-6 text-sm font-semibold text-white transition hover:opacity-90"
+          className="h-11 cursor-pointer rounded-full bg-linear-to-r from-blue-600 to-green-500 px-6 text-sm font-semibold text-white transition hover:opacity-90"
         >
           <Send className="mr-2 h-4 w-4" />
           Open in Email App
