@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Mail, Send, CheckCircle2, Copy, Check } from "lucide-react";
+import { Mail, Send, CheckCircle2, Copy, Check, Loader2 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -22,11 +22,14 @@ export default function ContactForm() {
   const [topic, setTopic] = useState(TOPICS[0]);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
-  const [prepared, setPrepared] = useState(false);
+  const [successMessage, setSuccessMessage] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [copied, setCopied] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    setError("");
+    setSuccessMessage("");
 
     const trimmedName = name.trim();
     const trimmedEmail = email.trim();
@@ -42,23 +45,41 @@ export default function ContactForm() {
       return;
     }
 
-    setError("");
+    setIsSubmitting(true);
 
-    const subject = `[${siteConfig.name}] ${topic} — ${trimmedName}`;
-    const body = [
-      `Name: ${trimmedName}`,
-      `Reply-To: ${trimmedEmail}`,
-      `Topic: ${topic}`,
-      "",
-      trimmedMessage,
-    ].join("\n");
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: trimmedName,
+          email: trimmedEmail,
+          topic,
+          message: trimmedMessage,
+        }),
+      });
 
-    const mailtoUrl = `mailto:${siteConfig.email}?subject=${encodeURIComponent(
-      subject
-    )}&body=${encodeURIComponent(body)}`;
+      const result = await response.json();
 
-    setPrepared(true);
-    window.location.href = mailtoUrl;
+      if (!response.ok || !result.success) {
+        setError(
+          result.message || "Could not send your message. Please try again."
+        );
+        return;
+      }
+
+      setSuccessMessage(
+        result.message || "Your message has been sent successfully!"
+      );
+      setName("");
+      setEmail("");
+      setTopic(TOPICS[0]);
+      setMessage("");
+    } catch {
+      setError("Network error. Please try again or email us directly.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleCopyEmail = async () => {
@@ -85,6 +106,7 @@ export default function ContactForm() {
             onChange={(e) => setName(e.target.value)}
             placeholder="Your full name"
             required
+            disabled={isSubmitting}
             className="h-11 border-blue-500/20 bg-black/40 text-white placeholder:text-gray-500 focus-visible:ring-green-500"
           />
         </div>
@@ -100,6 +122,7 @@ export default function ContactForm() {
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@example.com"
             required
+            disabled={isSubmitting}
             className="h-11 border-blue-500/20 bg-black/40 text-white placeholder:text-gray-500 focus-visible:ring-green-500"
           />
         </div>
@@ -113,6 +136,7 @@ export default function ContactForm() {
           id="contact-topic"
           value={topic}
           onChange={(e) => setTopic(e.target.value)}
+          disabled={isSubmitting}
           className="h-11 w-full rounded-md border border-blue-500/20 bg-black/40 px-3 text-sm text-white outline-none transition focus:border-green-500/60 focus:ring-2 focus:ring-green-500/30"
         >
           {TOPICS.map((item) => (
@@ -134,6 +158,7 @@ export default function ContactForm() {
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Tell us how we can help..."
           required
+          disabled={isSubmitting}
           className="w-full rounded-md border border-blue-500/20 bg-black/40 px-3 py-2.5 text-sm text-white placeholder:text-gray-500 outline-none transition focus:border-green-500/60 focus:ring-2 focus:ring-green-500/30"
         />
       </div>
@@ -144,28 +169,33 @@ export default function ContactForm() {
         </p>
       )}
 
-      {prepared && (
+      {successMessage && (
         <div
           role="status"
           className="flex items-start gap-3 rounded-2xl border border-green-500/30 bg-green-500/10 p-4 text-sm text-green-300"
         >
           <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
-          <p>
-            Your email app should open with your message pre-filled to{" "}
-            <strong className="text-white">{siteConfig.email}</strong>. If it
-            didn&apos;t open automatically, send your email directly using the
-            address below.
-          </p>
+          <p>{successMessage}</p>
         </div>
       )}
 
       <div className="flex flex-wrap items-center gap-3 pt-1">
         <Button
           type="submit"
+          disabled={isSubmitting}
           className="h-11 cursor-pointer rounded-full bg-linear-to-r from-blue-600 to-green-500 px-6 text-sm font-semibold text-white transition hover:opacity-90"
         >
-          <Send className="mr-2 h-4 w-4" />
-          Open in Email App
+          {isSubmitting ? (
+            <>
+              <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+              Sending...
+            </>
+          ) : (
+            <>
+              <Send className="mr-2 h-4 w-4" />
+              Send Message
+            </>
+          )}
         </Button>
 
         <Button

@@ -59,11 +59,6 @@ export default function Navbar() {
     if (el) el.scrollIntoView({ behavior: "smooth" });
   };
 
-  const publicLinks: NavLink[] = [
-    { label: "Features", href: "features" },
-    { label: "About", href: "about" },
-  ];
-
   const protectedLinks: NavLink[] = [
     {
       label: "Dashboard",
@@ -107,7 +102,6 @@ export default function Navbar() {
       {/* NAVBAR */}
       <nav className="fixed left-0 top-0 z-50 w-full border-b border-blue-500/20 bg-black/70 backdrop-blur-2xl">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-6">
-          
           {/* LOGO */}
           <Link href="/" className="flex items-center gap-3">
             <Image
@@ -129,16 +123,36 @@ export default function Navbar() {
 
           {/* DESKTOP LINKS */}
           <div className="hidden items-center gap-6 md:flex">
-            {!session &&
-              publicLinks.map((link) => (
+            {!session && (
+              <>
                 <button
-                  key={link.href}
-                  onClick={() => handleScrollToSection(link.href)}
+                  onClick={() => handleScrollToSection("features")}
                   className="text-sm font-medium text-gray-300 hover:text-green-400"
                 >
-                  {link.label}
+                  Features
                 </button>
-              ))}
+                <Link
+                  href="/about"
+                  className={`text-sm font-medium transition ${
+                    pathname === "/about"
+                      ? "text-green-400"
+                      : "text-gray-300 hover:text-green-400"
+                  }`}
+                >
+                  About
+                </Link>
+                <Link
+                  href="/contact"
+                  className={`text-sm font-medium transition ${
+                    pathname === "/contact"
+                      ? "text-green-400"
+                      : "text-gray-300 hover:text-green-400"
+                  }`}
+                >
+                  Contact
+                </Link>
+              </>
+            )}
 
             {session &&
               currentLinks.map((link) => {
@@ -220,7 +234,6 @@ export default function Navbar() {
               exit={{ x: "-100%" }}
               className="fixed left-0 top-0 z-50 flex h-full w-[82%] flex-col bg-slate-950 p-6"
             >
-              
               {/* CLOSE ICON ONLY */}
               <div className="flex justify-end">
                 <Button
@@ -234,17 +247,45 @@ export default function Navbar() {
 
               {/* LINKS */}
               <div className="mt-8 flex flex-col gap-3">
-                {!session &&
-                  publicLinks.map((link) => (
+                {!session && (
+                  <>
                     <Button
-                      key={link.href}
                       variant="ghost"
-                      onClick={() => handleScrollToSection(link.href)}
+                      onClick={() => handleScrollToSection("features")}
                       className="justify-start text-gray-200 hover:bg-blue-500/10 hover:text-green-400"
                     >
-                      {link.label}
+                      Features
                     </Button>
-                  ))}
+                    <Button
+                      variant="ghost"
+                      onClick={() => {
+                        router.push("/about");
+                        closeMobileMenu();
+                      }}
+                      className={`justify-start ${
+                        pathname === "/about"
+                          ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
+                          : "text-gray-200 hover:bg-blue-500/10 hover:text-green-400"
+                      }`}
+                    >
+                      About
+                    </Button>
+                    <Button
+                      variant="ghost"
+                      onClick={() => {
+                        router.push("/contact");
+                        closeMobileMenu();
+                      }}
+                      className={`justify-start ${
+                        pathname === "/contact"
+                          ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
+                          : "text-gray-200 hover:bg-blue-500/10 hover:text-green-400"
+                      }`}
+                    >
+                      Contact
+                    </Button>
+                  </>
+                )}
 
                 {session &&
                   currentLinks.map((link) => {
@@ -275,9 +316,7 @@ export default function Navbar() {
               <div className="mt-auto pt-10">
                 {session ? (
                   <Button
-                    onClick={() =>
-                      signOut({ callbackUrl: "/auth/login" })
-                    }
+                    onClick={() => signOut({ callbackUrl: "/auth/login" })}
                     className="w-full bg-red-500 text-white hover:bg-red-600"
                   >
                     <LogOut size={18} />

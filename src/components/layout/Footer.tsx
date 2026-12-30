@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 
 import { Separator } from "@/components/ui/separator";
+import { siteConfig } from "@/lib/site-config";
 
 export default function Footer() {
   const quickLinks = [
@@ -52,8 +53,16 @@ export default function Footer() {
       href: "/privacy-policy",
     },
     {
+      label: "Cookie Policy",
+      href: "/cookie-policy",
+    },
+    {
       label: "Terms & Conditions",
       href: "/terms",
+    },
+    {
+      label: "Disclaimer",
+      href: "/disclaimer",
     },
     {
       label: "Contact",
@@ -63,15 +72,12 @@ export default function Footer() {
 
   return (
     <footer className="relative overflow-hidden border-t border-blue-500/20 bg-black text-gray-300">
-
       {/* BACKGROUND EFFECT */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(59,130,246,0.15),transparent_30%),radial-gradient(circle_at_bottom_right,rgba(34,197,94,0.15),transparent_30%)]" />
 
       <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-
         {/* GRID */}
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
-
           {/* BRAND */}
           <motion.div
             initial={{ opacity: 0, y: 25 }}
@@ -89,7 +95,7 @@ export default function Footer() {
               />
 
               <span className="bg-linear-to-r from-blue-500 via-cyan-400 to-green-400 bg-clip-text text-2xl font-bold text-transparent">
-                Pulse Track
+                {siteConfig.name}
               </span>
             </div>
 
@@ -101,9 +107,7 @@ export default function Footer() {
 
             <div className="mt-5 flex items-center gap-2 text-green-400">
               <HeartPulse className="h-5 w-5" />
-              <span className="text-sm font-medium">
-                Train Smarter. Live Stronger.
-              </span>
+              <span className="text-sm font-medium">{siteConfig.tagline}</span>
             </div>
           </motion.div>
 
@@ -140,9 +144,7 @@ export default function Footer() {
             transition={{ delay: 0.2, duration: 0.45 }}
             viewport={{ once: true }}
           >
-            <h3 className="mb-5 text-lg font-semibold text-white">
-              Company
-            </h3>
+            <h3 className="mb-5 text-lg font-semibold text-white">Company</h3>
 
             <ul className="space-y-3">
               {companyLinks.map((link) => (
@@ -165,33 +167,34 @@ export default function Footer() {
             transition={{ delay: 0.3, duration: 0.45 }}
             viewport={{ once: true }}
           >
-            <h3 className="mb-5 text-lg font-semibold text-white">
-              Contact
-            </h3>
+            <h3 className="mb-5 text-lg font-semibold text-white">Contact</h3>
 
             <ul className="space-y-4 text-sm text-gray-400">
-
               <li className="flex items-start gap-3">
                 <PhoneCall className="mt-0.5 h-4 w-4 text-green-400" />
-
-                <span>
-                  +92 321 8971071
-                </span>
+                <a
+                  href={`tel:${siteConfig.phone.replace(/\s+/g, "")}`}
+                  className="hover:text-green-400"
+                >
+                  {siteConfig.phone}
+                </a>
               </li>
 
               <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-4 w-4 text-cyan-400" />
-
-                <span>
-                  support@pulsetrack.com
-                </span>
+                <a
+                  href={`mailto:${siteConfig.email}`}
+                  className="break-all hover:text-cyan-400"
+                >
+                  {siteConfig.email}
+                </a>
               </li>
 
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 text-blue-400" />
-
                 <span>
-                  Sahiwal, Punjab, Pakistan
+                  {siteConfig.address.city}, {siteConfig.address.province},{" "}
+                  {siteConfig.address.country}
                 </span>
               </li>
             </ul>
@@ -203,12 +206,11 @@ export default function Footer() {
 
         {/* BOTTOM */}
         <div className="flex flex-col items-center justify-between gap-4 text-center text-sm text-gray-500 md:flex-row">
-
           <p>
-            © {new Date().getFullYear()} Pulse Track. All rights reserved.
+            © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
           </p>
 
-          <div className="flex items-center gap-5">
+          <div className="flex flex-wrap items-center justify-center gap-5">
             <Link
               href="/privacy-policy"
               className="transition hover:text-green-400"
@@ -217,16 +219,24 @@ export default function Footer() {
             </Link>
 
             <Link
-              href="/terms"
-              className="transition hover:text-cyan-400"
+              href="/cookie-policy"
+              className="transition hover:text-green-400"
             >
+              Cookies
+            </Link>
+
+            <Link href="/terms" className="transition hover:text-cyan-400">
               Terms
             </Link>
 
             <Link
-              href="/contact"
-              className="transition hover:text-blue-400"
+              href="/disclaimer"
+              className="transition hover:text-cyan-400"
             >
+              Disclaimer
+            </Link>
+
+            <Link href="/contact" className="transition hover:text-blue-400">
               Support
             </Link>
           </div>

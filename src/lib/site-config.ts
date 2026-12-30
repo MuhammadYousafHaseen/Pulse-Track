@@ -4,7 +4,7 @@ export const siteConfig = {
   url: (
     process.env.NEXT_PUBLIC_SITE_URL || "https://pulse-track-lilac.vercel.app"
   ).replace(/\/+$/, ""),
-  email: "muhammadyousafhaseen@gmail.com",
+  email: "muhammadyousafhaseeb@gmail.com",
   owner: "Muhammad Yousaf",
   phone: "+92 321 8971071",
   address: {

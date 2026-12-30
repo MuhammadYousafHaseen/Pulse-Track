@@ -6,6 +6,12 @@ import { getToken } from "next-auth/jwt";
 // -----------------------------
 const PUBLIC_ROUTES = [
   "/",
+  "/about",
+  "/contact",
+  "/privacy-policy",
+  "/terms",
+  "/cookie-policy",
+  "/disclaimer",
   "/auth/login",
   "/auth/register",
 ];
@@ -13,7 +19,7 @@ const PUBLIC_ROUTES = [
 // -----------------------------
 // Admin route prefix
 // -----------------------------
-const ADMIN_ROUTE = "/admin";
+const ADMIN_ROUTE = "/admin-dashboard";
 
 // -----------------------------
 // Protected route prefixes
@@ -21,27 +27,18 @@ const ADMIN_ROUTE = "/admin";
 const PROTECTED_ROUTES = [
   "/dashboard",
   "/workouts",
-  "/diet",
-  "/water",
+  "/nutrition",
   "/weight",
   "/goals",
-  "/profile",
-  "/admin",
+  "/admin-dashboard",
 ];
 
 export async function proxy(req: NextRequest) {
-  
-
   const { pathname } = req.nextUrl;
 
-  // --------------------------------------------------
-  // IMPORTANT: NEVER interfere with NextAuth routes
-  // --------------------------------------------------
-  if (pathname.startsWith("/api/auth")) {
-    return NextResponse.next();
-  }
-
+  // Never interfere with NextAuth, API, Next internals, or static files
   if (
+    pathname.startsWith("/api/auth") ||
     pathname.startsWith("/api") ||
     pathname.startsWith("/_next") ||
     pathname.includes(".")
@@ -55,13 +52,10 @@ export async function proxy(req: NextRequest) {
     secret: process.env.NEXTAUTH_SECRET,
   });
 
-  // -----------------------------
   // 1. Public routes
-  // -----------------------------
   const isPublicRoute = PUBLIC_ROUTES.includes(pathname);
 
   if (isPublicRoute) {
-    // If logged in, prevent access to login/register
     if (
       token &&
       (pathname === "/auth/login" || pathname === "/auth/register")
@@ -72,9 +66,7 @@ export async function proxy(req: NextRequest) {
     return NextResponse.next();
   }
 
-  // -----------------------------
   // 2. Protected routes
-  // -----------------------------
   const isProtectedRoute = PROTECTED_ROUTES.some((route) =>
     pathname.startsWith(route)
   );
@@ -83,9 +75,7 @@ export async function proxy(req: NextRequest) {
     return NextResponse.redirect(new URL("/auth/login", req.url));
   }
 
-  // -----------------------------
   // 3. Admin protection
-  // -----------------------------
   if (pathname.startsWith(ADMIN_ROUTE)) {
     if (!token) {
       return NextResponse.redirect(new URL("/auth/login", req.url));
@@ -96,25 +86,18 @@ export async function proxy(req: NextRequest) {
     }
   }
 
-  // -----------------------------
   // 4. Allow request
-  // -----------------------------
   return NextResponse.next();
 }
 
-// -----------------------------
-// Matcher (IMPORTANT FIX HERE)
-// -----------------------------
 export const config = {
   matcher: [
     "/dashboard/:path*",
     "/workouts/:path*",
-    "/diet/:path*",
-    "/water/:path*",
+    "/nutrition/:path*",
     "/weight/:path*",
     "/goals/:path*",
-    "/profile/:path*",
-    "/admin/:path*",
+    "/admin-dashboard/:path*",
     "/auth/login",
     "/auth/register",
   ],
