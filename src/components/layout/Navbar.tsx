@@ -132,6 +132,16 @@ export default function Navbar() {
                   Features
                 </button>
                 <Link
+                  href="/guides"
+                  className={`text-sm font-medium transition ${
+                    pathname.startsWith("/guides")
+                      ? "text-green-400"
+                      : "text-gray-300 hover:text-green-400"
+                  }`}
+                >
+                  Guides
+                </Link>
+                <Link
                   href="/about"
                   className={`text-sm font-medium transition ${
                     pathname === "/about"
@@ -255,6 +265,20 @@ export default function Navbar() {
                       className="justify-start text-gray-200 hover:bg-blue-500/10 hover:text-green-400"
                     >
                       Features
+                    </Button>
+                    <Button
+                      variant="ghost"
+                      onClick={() => {
+                        router.push("/guides");
+                        closeMobileMenu();
+                      }}
+                      className={`justify-start ${
+                        pathname.startsWith("/guides")
+                          ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
+                          : "text-gray-200 hover:bg-blue-500/10 hover:text-green-400"
+                      }`}
+                    >
+                      Guides
                     </Button>
                     <Button
                       variant="ghost"

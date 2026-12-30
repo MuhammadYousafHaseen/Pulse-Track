@@ -49,6 +49,14 @@ export default function Footer() {
       href: "/about",
     },
     {
+      label: "Guides",
+      href: "/guides",
+    },
+    {
+      label: "Methodology",
+      href: "/methodology",
+    },
+    {
       label: "Privacy Policy",
       href: "/privacy-policy",
     },
