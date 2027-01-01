@@ -3,7 +3,7 @@ import mongoose, { Schema, Document, Model } from "mongoose";
 export interface IUser extends Document {
   name: string;
   email: string;
-  password: string;
+  password?: string;
   image?: string;
 
   role: "user" | "admin";
@@ -35,7 +35,7 @@ const userSchema: Schema<IUser> = new Schema(
 
     password: {
       type: String,
-      required: true,
+      required: false,
       select: false,
     },
 
