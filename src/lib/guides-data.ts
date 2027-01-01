@@ -849,6 +849,221 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       },
     ],
   },
+  {
+    slug: "how-many-steps-a-day-do-you-need",
+    title: "How Many Steps a Day Do You Actually Need? (7,000 vs. 10,000)",
+    seoTitle: "How Many Steps a Day Do You Really Need?",
+    seoDescription:
+      "You do not always need 10,000 steps to improve your health. Learn realistic daily step targets for beginners, fat loss, and long-term consistency.",
+    excerpt:
+      "The famous 10,000-step rule is helpful, but even 6,000 to 8,000 daily steps deliver meaningful health and fat-loss benefits for busy people.",
+    category: "Fat Loss",
+    readTime: "4 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories",
+      note: "See how increasing daily movement supports your energy balance.",
+    },
+    sources: [
+      {
+        label: "CDC — Physical Activity Basics",
+        url: "https://www.cdc.gov/physical-activity-basics/index.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "Where 10,000 Steps Came From",
+        paragraphs: [
+          "The 10,000-step target is a memorable benchmark, not a strict medical threshold. Research shows health benefits begin well below 10,000 steps and continue rising gradually as daily movement increases.",
+        ],
+      },
+      {
+        heading: "How to Set Your Own Realistic Target",
+        paragraphs: [
+          "Instead of jumping from 2,500 steps to 10,000 overnight, build up in small weekly increments.",
+        ],
+        bullets: [
+          "Check your current 7-day average using your phone or watch.",
+          "Add 1,000 to 1,500 steps per day for the next two weeks.",
+          "Break it up with two short 10-minute brisk walks after lunch or dinner.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "bmi-explained-and-its-limits",
+    title: "BMI Explained: What Body Mass Index Measures (and Its Limits)",
+    seoTitle: "BMI Explained: What It Measures & Why It Isn't Everything",
+    seoDescription:
+      "Understand how Body Mass Index (BMI) is calculated, what the adult ranges mean, and why muscle mass, age, and waist size matter too.",
+    excerpt:
+      "BMI is a quick screening number—not a full picture of your health. Here is how to interpret it properly alongside strength and waist trends.",
+    category: "Fat Loss",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open BMI Calculator",
+      href: "/calculators/bmi",
+      note: "Check your current BMI using metric units (kg and cm).",
+    },
+    sources: [
+      {
+        label: "CDC — About Adult BMI",
+        url: "https://www.cdc.gov/bmi/about/index.html",
+      },
+      {
+        label: "MedlinePlus — Body Mass Index",
+        url: "https://medlineplus.gov/bodyweight.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "How BMI Is Calculated",
+        paragraphs: [
+          "Body Mass Index divides your weight in kilograms by your height in meters squared. It gives healthcare providers a fast starting point for spotting potential weight-related health risks across large populations.",
+        ],
+      },
+      {
+        heading: "Key Limitations to Keep in Mind",
+        paragraphs: [
+          "BMI does not separate muscle from body fat, nor does it show where fat is stored.",
+        ],
+        bullets: [
+          "Muscular lifters and athletes can fall into the 'overweight' range while staying very lean.",
+          "Older adults with lower muscle mass may have a 'normal' BMI despite higher body fat.",
+          "Pair BMI with waist circumference, energy levels, strength progress, and regular medical checkups.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "creatine-benefits-and-side-effects-basics",
+    title: "Creatine Monohydrate: Benefits, Dosage & Common Questions",
+    seoTitle: "Creatine Monohydrate Guide: Benefits, Dosage & Safety",
+    seoDescription:
+      "A clear, evidence-based overview of creatine monohydrate—how it works, typical daily dosage, hydration tips, and who should check with a doctor first.",
+    excerpt:
+      "Creatine is one of the most studied sports supplements in the world. Here is what it actually does, how much to take, and what myths to ignore.",
+    category: "Nutrition",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Water Intake Calculator",
+      href: "/calculators/water-intake",
+      note: "Keep daily hydration steady when taking creatine alongside training.",
+    },
+    sources: [
+      {
+        label: "MedlinePlus — Creatine",
+        url: "https://medlineplus.gov/druginfo/natural/873.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "How Creatine Supports Training",
+        paragraphs: [
+          "Creatine helps your muscles regenerate quick energy (ATP) during short, high-intensity efforts like lifting weights or sprinting. Over weeks of consistent use, it can help you squeeze out an extra rep or two, supporting gradual strength gains.",
+        ],
+      },
+      {
+        heading: "Practical Usage & Safety Notes",
+        paragraphs: [
+          "Stick to plain creatine monohydrate rather than expensive blends.",
+        ],
+        bullets: [
+          "Standard dose: 3 to 5 grams daily, taken consistently at any time of day.",
+          "No loading phase is required—daily intake saturates muscles within a few weeks.",
+          "Drink plenty of water throughout the day, as muscles draw in slightly more fluid.",
+          "If you have kidney disease or take prescription medications, consult a doctor before using creatine.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "why-muscles-are-sore-after-a-workout",
+    title: "Why Muscles Are Sore After a Workout (DOMS Explained)",
+    seoTitle: "Why Are Muscles Sore After Working Out? (DOMS Guide)",
+    seoDescription:
+      "Learn what causes delayed onset muscle soreness (DOMS), whether soreness means a good workout, and safe ways to ease stiffness and recover faster.",
+    excerpt:
+      "Waking up stiff 24 to 48 hours after a new workout is normal. Learn what DOMS is, when to train through it, and when to rest.",
+    category: "Recovery",
+    readTime: "4 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Water Intake Calculator",
+      href: "/calculators/water-intake",
+      note: "Support recovery with consistent daily hydration and rest.",
+    },
+    sections: [
+      {
+        heading: "Soreness Does Not Measure Workout Quality",
+        paragraphs: [
+          "Delayed onset muscle soreness (DOMS) usually shows up when you try a new exercise, return after a break, or increase volume too quickly. As your body adapts over a couple of weeks, soreness decreases—even while you keep getting stronger.",
+        ],
+      },
+      {
+        heading: "Simple Ways to Ease Soreness",
+        paragraphs: [
+          "Mild stiffness responds best to gentle movement rather than complete bed rest.",
+        ],
+        bullets: [
+          "Take a light 15–20 minute walk to boost blood flow.",
+          "Eat enough protein and stay hydrated.",
+          "Get 7–9 hours of sleep.",
+          "Stop and consult a doctor if you feel sharp joint pain, swelling, or bruising—that is different from normal muscle soreness.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-stay-consistent-with-exercise",
+    title: "How to Stay Consistent With Exercise (Even When Motivation Fades)",
+    seoTitle: "How to Stay Consistent With Exercise: 6 Practical Habits",
+    seoDescription:
+      "Motivation comes and goes. Use these 6 practical habits—smaller sessions, scheduled times, and simple tracking—to build a lasting fitness routine.",
+    excerpt:
+      "You do not need perfect willpower every day. Build a flexible routine that survives busy weeks, exams, and low-energy days.",
+    category: "Training",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open BMI Calculator",
+      href: "/calculators/bmi",
+      note: "Check your baseline and pair it with steady weekly logs inside PulseTrack.",
+    },
+    sections: [
+      {
+        heading: "Lower the Starting Bar on Busy Days",
+        paragraphs: [
+          "The biggest killer of consistency is the all-or-nothing mindset. If you cannot finish a 60-minute workout, do a 15-minute home session or take a brisk 20-minute walk instead of skipping completely.",
+        ],
+      },
+      {
+        heading: "Habits That Keep You Showing Up",
+        paragraphs: [
+          "Rely on environment and simple structure rather than waiting to feel inspired.",
+        ],
+        bullets: [
+          "Schedule workouts at the same time each day like a class or appointment.",
+          "Lay out your workout clothes and water bottle the night before.",
+          "Track every completed session—seeing a streak grow motivates you to protect it.",
+          "Focus on how exercise improves mood, energy, and sleep, not just the scale.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string): GuideArticle | undefined {
