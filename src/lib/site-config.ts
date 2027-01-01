@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "PulseTrack",
   tagline: "Train Smarter. Live Stronger.",
   url: (
-    process.env.NEXT_PUBLIC_SITE_URL || "https://pulse-track-lilac.vercel.app"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://pulsetrackofficial.netlify.app/"
   ).replace(/\/+$/, ""),
   email: "muhammadyousafhaseen@gmail.com",
   owner: "Muhammad Yousaf",
