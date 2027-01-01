@@ -87,7 +87,7 @@ export default function ContactPage() {
 
       <LegalSection title="Send a Message">
         <p className="text-gray-400">
-          Fill out the form below to send your message directly to our team, or
+          Fill out the form below to submit your message—we store it securely and review inquiries regularly, or
           email us anytime at{" "}
           <strong className="text-white">{siteConfig.email}</strong>.
         </p>
