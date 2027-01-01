@@ -1,12 +1,23 @@
 export type GuideArticle = {
   slug: string;
   title: string;
+  seoTitle: string;
+  seoDescription: string;
   excerpt: string;
   category: string;
   readTime: string;
   publishedAt: string;
   updatedAt: string;
   author: string;
+  relatedCalculator?: {
+    label: string;
+    href: string;
+    note: string;
+  };
+  sources?: Array<{
+    label: string;
+    url: string;
+  }>;
   sections: Array<{
     heading: string;
     paragraphs: string[];
@@ -16,15 +27,237 @@ export type GuideArticle = {
 
 export const GUIDE_ARTICLES: GuideArticle[] = [
   {
+    slug: "how-to-lose-fat-safely-for-beginners",
+    title: "How to Lose Fat Safely for Beginners (No Crash Diets)",
+    seoTitle: "How to Lose Fat Safely for Beginners: Sustainable Guide",
+    seoDescription:
+      "Learn how to lose body fat steadily without crash diets. Practical steps on calorie deficit, protein intake, walking, strength training, and sleep.",
+    excerpt:
+      "A realistic, science-aligned guide to steady fat loss using a moderate calorie deficit, daily movement, enough protein, and sleep—without extreme restriction.",
+    category: "Fat Loss",
+    readTime: "6 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories",
+      note: "Estimate your maintenance calories and a moderate fat-loss deficit.",
+    },
+    sources: [
+      {
+        label: "CDC — Losing Weight",
+        url: "https://www.cdc.gov/healthy-weight-growth/losing-weight/index.html",
+      },
+      {
+        label: "MedlinePlus — Weight Loss",
+        url: "https://medlineplus.gov/weightloss.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "Start With a Moderate Calorie Deficit",
+        paragraphs: [
+          "Sustainable fat loss happens when you consistently eat slightly fewer calories than your body burns each day. Extreme crash diets often cause fatigue, muscle loss, and quick rebound weight gain.",
+          "A moderate deficit of roughly 300 to 500 calories below maintenance helps most adults lose weight gradually while keeping energy levels steady for work, study, and workouts.",
+        ],
+      },
+      {
+        heading: "Protect Muscle With Protein and Resistance Training",
+        paragraphs: [
+          "When losing weight, the goal is to lose body fat while keeping as much muscle as possible.",
+        ],
+        bullets: [
+          "Include a clear protein source at each meal (eggs, chicken, fish, lentils, yogurt, or beans).",
+          "Perform full-body strength or bodyweight training 2–3 times per week.",
+          "Avoid cutting food groups unnecessarily—focus on portion control and whole foods.",
+        ],
+      },
+      {
+        heading: "Build Daily Movement Beyond the Gym",
+        paragraphs: [
+          "Walking is one of the easiest and most sustainable ways to increase daily energy burn. Adding a 20–30 minute brisk walk after meals or aiming for steady daily steps supports fat loss without taxing recovery.",
+        ],
+      },
+      {
+        heading: "Track Weekly Trends, Not Single Days",
+        paragraphs: [
+          "Body weight naturally fluctuates from day to day due to water retention, salt intake, digestion, and sleep. Weigh yourself under similar conditions and focus on the 2-to-4-week trend rather than one morning reading.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "20-minute-home-workout-no-equipment",
+    title: "20-Minute Home Workout for Beginners (No Equipment Needed)",
+    seoTitle: "20-Minute Home Workout for Beginners (No Equipment)",
+    seoDescription:
+      "Follow this simple 20-minute full-body home workout with zero equipment. Beginner-friendly exercises, rounds, rest times, and warm-up tips.",
+    excerpt:
+      "A simple full-body routine you can do in your bedroom or living room with zero equipment—ideal for busy schedules and beginners building consistency.",
+    category: "Home Workouts",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Water Intake Calculator",
+      href: "/calculators/water-intake",
+      note: "Estimate your daily hydration target based on body weight and workout length.",
+    },
+    sources: [
+      {
+        label: "health.gov — Physical Activity Guidelines",
+        url: "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines",
+      },
+    ],
+    sections: [
+      {
+        heading: "3-Minute Warm-Up",
+        paragraphs: [
+          "Never jump straight into hard reps. Spend three minutes warming up your joints and raising your heart rate lightly.",
+        ],
+        bullets: [
+          "Marching in place or light jumping jacks — 60 seconds.",
+          "Arm circles (forward and backward) — 45 seconds.",
+          "Bodyweight hip hinges and gentle torso twists — 45 seconds.",
+          "Easy half-squats — 30 seconds.",
+        ],
+      },
+      {
+        heading: "The 15-Minute Main Circuit (3 Rounds)",
+        paragraphs: [
+          "Perform each movement for 40 seconds with controlled form, then rest for 20 seconds before moving to the next exercise. Rest 60 seconds after each full round.",
+        ],
+        bullets: [
+          "Bodyweight Squats (or sit-to-stands using a sturdy chair).",
+          "Incline Push-Ups (hands on a wall, desk, or stable table).",
+          "Glute Bridges (lying on your back, squeezing at the top).",
+          "Reverse Lunges (step back carefully, alternating legs).",
+          "Forearm Plank (or knees-down plank if building core strength).",
+        ],
+      },
+      {
+        heading: "2-Minute Cool-Down",
+        paragraphs: [
+          "Walk slowly for a minute to bring your breathing down, then hold light stretches for your chest, quads, and hamstrings for 20–30 seconds each. Aim for 3 sessions per week with rest days in between.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "high-protein-pakistani-foods-on-a-budget",
+    title: "High-Protein Pakistani Foods on a Budget",
+    seoTitle: "High-Protein Pakistani Foods on a Budget (Everyday List)",
+    seoDescription:
+      "Affordable high-protein foods commonly available in Pakistan—eggs, chicken, lentils, chickpeas, yogurt, and milk—for muscle recovery and fat loss.",
+    excerpt:
+      "You do not need expensive imported supplements to hit your daily protein goal. Here are practical, affordable protein options found in everyday Pakistani kitchens.",
+    category: "Nutrition",
+    readTime: "6 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories",
+      note: "Find your daily calorie target to pair with these budget protein foods.",
+    },
+    sources: [
+      {
+        label: "MedlinePlus — Dietary Proteins",
+        url: "https://medlineplus.gov/dietaryproteins.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Whole Foods Beat Expensive Supplements",
+        paragraphs: [
+          "Protein powders are convenient, but they are never required to build strength or lose fat. Whole foods provide protein along with vitamins, minerals, and fiber that keep you fuller for longer.",
+        ],
+      },
+      {
+        heading: "Affordable Everyday Protein Sources",
+        paragraphs: [
+          "Combining simple animal and plant sources keeps monthly grocery costs low while covering your daily needs.",
+        ],
+        bullets: [
+          "Eggs: Affordable, quick to cook, and roughly 6 g of protein per large egg.",
+          "Chicken Breast or Boneless Thighs: Easy to grill, boil, or cook in light masala.",
+          "Daal (Moong, Masoor, Chana): Great budget staple; pair with rice or roti for a balanced meal.",
+          "Chana (Boiled Chickpeas / Roasted Chana): High in fiber and protein for snacks or salads.",
+          "Dahi (Plain Yogurt) & Milk: Versatile additions to meals, lassi (unsweetened), or smoothies.",
+        ],
+      },
+      {
+        heading: "Simple Tip for Higher Protein Meals",
+        paragraphs: [
+          "Keep oil measured with a spoon when cooking curries or eggs. Two extra tablespoons of cooking oil add over 240 calories without extra protein—controlling oil makes both fat loss and clean muscle gain much easier.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-do-squats-and-push-ups-correctly",
+    title: "How to Do Squats & Push-Ups Correctly (Common Mistakes)",
+    seoTitle: "Squat & Push-Up Form Guide: Avoid Common Mistakes",
+    seoDescription:
+      "Learn proper squat and push-up form step by step, plus the most common beginner mistakes that reduce results or strain your joints.",
+    excerpt:
+      "Better form means safer joints and stronger muscles. Use these quick cues to fix the most common squat and push-up mistakes right away.",
+    category: "Exercise Form",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open One-Rep Max (1RM) Calculator",
+      href: "/calculators/one-rep-max",
+      note: "Estimate your strength safely from clean submaximal sets.",
+    },
+    sections: [
+      {
+        heading: "Bodyweight Squat Form Cues",
+        paragraphs: [
+          "Stand with feet roughly shoulder-width apart and toes turned slightly outward. Sit your hips back and down as if lowering onto a chair while keeping your chest tall and heels flat on the floor.",
+        ],
+        bullets: [
+          "Mistake to avoid: Letting knees collapse sharply inward—gently track knees in line with your toes.",
+          "Mistake to avoid: Lifting heels off the floor—keep weight balanced across the whole foot.",
+          "Progression tip: Start with chair box-squats if full depth feels unstable.",
+        ],
+      },
+      {
+        heading: "Push-Up Form Cues",
+        paragraphs: [
+          "Place hands slightly wider than shoulder-width, brace your core so your body forms a straight line from head to heels, and lower your chest under control until elbows reach roughly a 45-degree angle from your torso.",
+        ],
+        bullets: [
+          "Mistake to avoid: Sagging hips or arching the lower back—squeeze glutes and abs together.",
+          "Mistake to avoid: Flaring elbows straight out to 90 degrees—tuck them slightly for shoulder comfort.",
+          "Scaling tip: Use incline push-ups on a sturdy table or wall before dropping to the floor.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "how-to-track-workouts-for-consistent-progress",
     title: "How to Track Workouts for Consistent Strength & Cardio Progress",
+    seoTitle: "How to Track Workouts for Consistent Progress",
+    seoDescription:
+      "A practical guide to logging sets, reps, duration, and perceived effort so your workout history helps you apply gradual progressive overload.",
     excerpt:
       "A practical guide to logging sets, reps, duration, and perceived effort so your workout history actually helps you improve week over week.",
     category: "Training",
     readTime: "5 min read",
     publishedAt: "2026-12-29",
-    updatedAt: "2026-12-29",
+    updatedAt: "2027-01-01",
     author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open One-Rep Max (1RM) Calculator",
+      href: "/calculators/one-rep-max",
+      note: "Estimate your 1RM from a submaximal lift using the Epley formula.",
+    },
     sections: [
       {
         heading: "Why Logging Beats Guessing",
@@ -56,13 +289,21 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   {
     slug: "calorie-logging-basics-without-obsessing",
     title: "Calorie & Macro Logging Basics Without Overcomplicating Meals",
+    seoTitle: "Calorie & Macro Logging Basics for Beginners",
+    seoDescription:
+      "Learn realistic calorie and macronutrient tracking using consistent portions, protein anchors, and weekly averages instead of perfectionism.",
     excerpt:
       "Learn how to build realistic calorie and macronutrient awareness using consistent portions, protein anchors, and weekly averages instead of perfectionism.",
     category: "Nutrition",
     readTime: "6 min read",
     publishedAt: "2026-12-29",
-    updatedAt: "2026-12-29",
+    updatedAt: "2027-01-01",
     author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories",
+      note: "Estimate your maintenance, fat-loss, and lean-gain calorie targets.",
+    },
     sections: [
       {
         heading: "Focus on Weekly Trends, Not Single Days",
@@ -92,13 +333,21 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   {
     slug: "hydration-and-recovery-habits",
     title: "Hydration & Recovery Habits That Support Better Workouts",
+    seoTitle: "Hydration & Recovery Habits for Better Workouts",
+    seoDescription:
+      "Simple daily hydration targets, sleep cues, and light recovery strategies that help you stay consistent and reduce workout burnout.",
     excerpt:
       "Simple daily hydration targets, sleep cues, and light recovery strategies that help you stay consistent and reduce burnout.",
     category: "Recovery",
     readTime: "4 min read",
     publishedAt: "2026-12-29",
-    updatedAt: "2026-12-29",
+    updatedAt: "2027-01-01",
     author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Water Intake Calculator",
+      href: "/calculators/water-intake",
+      note: "Estimate a daily hydration baseline adjusted for exercise duration.",
+    },
     sections: [
       {
         heading: "Hydration Beyond a Single Fixed Number",

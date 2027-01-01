@@ -34,7 +34,7 @@ const CALCULATORS = [
     description:
       "Estimate maintenance, fat-loss, and lean-gain calorie targets using the Mifflin-St Jeor equation.",
     icon: Flame,
-    status: "Next",
+    status: "Live",
   },
   {
     href: "/calculators/one-rep-max",
@@ -42,7 +42,7 @@ const CALCULATORS = [
     description:
       "Estimate your 1RM from a submaximal lift using the Epley formula to plan progressive overload.",
     icon: Dumbbell,
-    status: "Next",
+    status: "Live",
   },
   {
     href: "/calculators/water-intake",
@@ -50,7 +50,7 @@ const CALCULATORS = [
     description:
       "Estimate a practical daily hydration baseline adjusted for body weight and workout duration.",
     icon: Droplets,
-    status: "Next",
+    status: "Live",
   },
 ];
 

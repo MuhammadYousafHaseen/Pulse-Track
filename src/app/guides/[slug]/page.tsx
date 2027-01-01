@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowRight, Calculator, Clock, User } from "lucide-react";
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -29,19 +29,24 @@ export async function generateMetadata({
   }
 
   return {
-    title: article.title,
-    description: article.excerpt,
+    title: article.seoTitle,
+    description: article.seoDescription,
     alternates: {
       canonical: `/guides/${article.slug}`,
     },
     openGraph: {
       type: "article",
-      title: `${article.title} | ${siteConfig.name}`,
-      description: article.excerpt,
+      title: `${article.seoTitle} | ${siteConfig.name}`,
+      description: article.seoDescription,
       url: `${siteConfig.url}/guides/${article.slug}`,
       publishedTime: article.publishedAt,
       modifiedTime: article.updatedAt,
       authors: [article.author],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: article.seoTitle,
+      description: article.seoDescription,
     },
   };
 }
@@ -54,11 +59,11 @@ export default async function GuideDetailPage({ params }: PageProps) {
     notFound();
   }
 
-  const jsonLd = {
+  const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: article.title,
-    description: article.excerpt,
+    headline: article.seoTitle,
+    description: article.seoDescription,
     author: {
       "@type": "Person",
       name: article.author,
@@ -73,6 +78,31 @@ export default async function GuideDetailPage({ params }: PageProps) {
     mainEntityOfPage: `${siteConfig.url}/guides/${article.slug}`,
   };
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: siteConfig.url,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Guides",
+        item: `${siteConfig.url}/guides`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: article.title,
+        item: `${siteConfig.url}/guides/${article.slug}`,
+      },
+    ],
+  };
+
   return (
     <>
       <Navbar />
@@ -82,7 +112,11 @@ export default async function GuideDetailPage({ params }: PageProps) {
 
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
         />
 
         <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
@@ -116,7 +150,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
                 <Clock className="h-4 w-4 text-green-400" />
                 {article.readTime}
               </span>
-              <span>Published: {article.publishedAt}</span>
+              <span>Updated: {article.updatedAt}</span>
             </div>
           </header>
 
@@ -147,9 +181,57 @@ export default async function GuideDetailPage({ params }: PageProps) {
               </section>
             ))}
 
+            {article.relatedCalculator && (
+              <div className="rounded-2xl border border-green-500/30 bg-green-500/5 p-5">
+                <div className="flex flex-wrap items-center justify-between gap-4">
+                  <div className="flex items-start gap-3">
+                    <Calculator className="mt-0.5 h-5 w-5 text-green-400" />
+                    <div>
+                      <p className="font-semibold text-white">
+                        Try the Related Free Tool
+                      </p>
+                      <p className="mt-1 text-sm text-gray-400">
+                        {article.relatedCalculator.note}
+                      </p>
+                    </div>
+                  </div>
+                  <Link
+                    href={article.relatedCalculator.href}
+                    className="inline-flex items-center gap-1.5 rounded-full bg-linear-to-r from-blue-600 to-green-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
+                  >
+                    {article.relatedCalculator.label}
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
+              </div>
+            )}
+
+            {article.sources && article.sources.length > 0 && (
+              <div className="border-t border-blue-500/10 pt-5 text-xs text-gray-400">
+                <p className="font-semibold uppercase tracking-wider text-gray-300">
+                  Sources &amp; Further Reading
+                </p>
+                <ul className="mt-2 space-y-1">
+                  {article.sources.map((src) => (
+                    <li key={src.url}>
+                      <a
+                        href={src.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-cyan-400 hover:underline"
+                      >
+                        {src.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             <div className="rounded-2xl border border-blue-500/20 bg-black/40 p-4 text-xs leading-6 text-gray-400">
               This guide is for general educational purposes only and is not
-              medical advice. See our{" "}
+              medical advice. Consult a qualified healthcare professional before
+              changing your exercise or nutrition plan. See our{" "}
               <Link
                 href="/disclaimer"
                 className="text-cyan-400 hover:underline"
