@@ -411,6 +411,227 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       },
     ],
   },
+  {
+    slug: "3-day-full-body-gym-plan-for-beginners",
+    title: "3-Day Full-Body Gym Plan for Beginners (Simple Schedule)",
+    seoTitle: "3-Day Full-Body Gym Workout Plan for Beginners",
+    seoDescription:
+      "A beginner-friendly 3-day full-body gym plan using simple compound lifts, sets, reps, and rest days to build strength safely and consistently.",
+    excerpt:
+      "Train your whole body three days a week with a straightforward, repeatable gym routine—perfect for building strength without spending hours in the gym.",
+    category: "Training",
+    readTime: "6 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open One-Rep Max (1RM) Calculator",
+      href: "/calculators/one-rep-max",
+      note: "Estimate your training weights safely from clean submaximal sets.",
+    },
+    sources: [
+      {
+        label: "health.gov — Physical Activity Guidelines",
+        url: "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Full-Body Works Best for Beginners",
+        paragraphs: [
+          "Training the full body three times a week (for example Monday, Wednesday, and Friday) lets you practice fundamental movement patterns frequently while giving muscles a full rest day between sessions.",
+          "Instead of chasing complex isolation routines, focus on learning clean form on five or six reliable exercises.",
+        ],
+      },
+      {
+        heading: "The 3-Day Schedule (Repeat Every Week)",
+        paragraphs: [
+          "Warm up for 5–10 minutes before lifting, rest 60–90 seconds between sets, and stop each set with 1–2 good reps left in reserve.",
+        ],
+        bullets: [
+          "Goblet Squat or Leg Press — 3 sets × 8–12 reps",
+          "Dumbbell Bench Press or Machine Chest Press — 3 sets × 8–12 reps",
+          "Seated Cable Row or Lat Pulldown — 3 sets × 8–12 reps",
+          "Dumbbell Romanian Deadlift — 3 sets × 10–12 reps",
+          "Dumbbell Overhead Press — 2–3 sets × 8–12 reps",
+          "Forearm Plank — 3 rounds × 30–45 seconds",
+        ],
+      },
+      {
+        heading: "How to Progress Week by Week",
+        paragraphs: [
+          "Once you can complete the top end of the rep range (for example, 3 clean sets of 12 reps) with solid control, add the smallest available weight increment next session and work back up from 8 reps.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "push-pull-legs-explained-for-beginners",
+    title: "Push, Pull, Legs (PPL) Explained: Is It Right for You?",
+    seoTitle: "Push Pull Legs (PPL) Split Explained for Beginners",
+    seoDescription:
+      "Learn how the Push, Pull, Legs workout split works, how to schedule 3-day or 6-day routines, and when beginners should choose full-body instead.",
+    excerpt:
+      "A clear breakdown of the popular Push, Pull, Legs split—how muscles are grouped, sample exercises, and how to pick the right weekly frequency.",
+    category: "Training",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open One-Rep Max (1RM) Calculator",
+      href: "/calculators/one-rep-max",
+      note: "Use your estimated 1RM to pick appropriate working weights for compound lifts.",
+    },
+    sections: [
+      {
+        heading: "How Muscles Are Grouped in PPL",
+        paragraphs: [
+          "Push, Pull, Legs organizes workouts by movement pattern rather than isolated body parts so overlapping muscles recover together.",
+        ],
+        bullets: [
+          "Push Day: Chest, shoulders, and triceps (bench press, overhead press, dips, lateral raises).",
+          "Pull Day: Upper back, lats, and biceps (rows, pull-ups or lat pulldowns, face pulls, curls).",
+          "Leg Day: Quads, hamstrings, glutes, and calves (squats, leg press, RDLs, lunges, calf raises).",
+        ],
+      },
+      {
+        heading: "Choosing 3 Days vs. 6 Days per Week",
+        paragraphs: [
+          "Beginners or busy students and professionals often recover better running PPL 3 days per week or alternating full-body workouts. Six-day PPL works best once you have consistent sleep, nutrition, and several months of lifting experience.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "warm-up-routine-before-lifting-weights",
+    title: "5-Minute Warm-Up Routine Before Lifting Weights",
+    seoTitle: "5-Minute Warm-Up Routine Before Lifting Weights",
+    seoDescription:
+      "Prepare your joints and muscles before strength training with this quick 5-minute dynamic warm-up—no static stretching required beforehand.",
+    excerpt:
+      "A fast, practical warm-up sequence that raises blood flow, loosens stiff joints, and helps you lift heavier with better form and less discomfort.",
+    category: "Exercise Form",
+    readTime: "4 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open One-Rep Max (1RM) Calculator",
+      href: "/calculators/one-rep-max",
+      note: "Plan gradual warm-up sets ramping up to your target working weight.",
+    },
+    sources: [
+      {
+        label: "MedlinePlus — Benefits of Exercise",
+        url: "https://medlineplus.gov/benefitsofexercise.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "Dynamic Movement Over Static Holds",
+        paragraphs: [
+          "Long static stretches before heavy lifting can temporarily reduce power output. Instead, use light dynamic movements that mimic the exercises you are about to perform.",
+        ],
+      },
+      {
+        heading: "Your 5-Minute Pre-Lift Sequence",
+        paragraphs: [
+          "Move smoothly without forcing painful ranges of motion.",
+        ],
+        bullets: [
+          "2 minutes light cardio (brisk treadmill walk, cycling, or jumping jacks).",
+          "10 arm circles forward and backward, plus 10 band pull-aparts or scapular squeezes.",
+          "10 bodyweight squats with a brief pause at the bottom.",
+          "10 hip hinges (Hands on hips, pushing hips back with a flat back).",
+          "1–2 lighter ramp-up sets of your first main exercise before adding working weight.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-many-rest-days-do-you-need",
+    title: "How Many Rest Days Do You Need for Muscle Growth?",
+    seoTitle: "How Many Rest Days Do You Need Per Week?",
+    seoDescription:
+      "Find out how many rest days per week support muscle growth and fat loss, signs you are overtraining, and what to do on active recovery days.",
+    excerpt:
+      "Muscles grow when you recover, not while you tear them down. Learn how to balance training days and rest days for steady progress.",
+    category: "Recovery",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Water Intake Calculator",
+      href: "/calculators/water-intake",
+      note: "Stay hydrated on both training and rest days to support recovery.",
+    },
+    sources: [
+      {
+        label: "CDC — Physical Activity Basics",
+        url: "https://www.cdc.gov/physical-activity-basics/index.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "The General Sweet Spot: 1–3 Rest Days per Week",
+        paragraphs: [
+          "Most beginners and intermediate lifters progress best with 2 to 4 rest days per week (training 3 to 5 days). More advanced athletes may need only 1 to 2 full rest days if their sessions are well-managed.",
+        ],
+      },
+      {
+        heading: "What to Do on Active Recovery Days",
+        paragraphs: [
+          "Rest days do not have to mean lying on the couch all day. Light movement boosts circulation without adding fatigue.",
+        ],
+        bullets: [
+          "Go for a relaxed 20–30 minute walk.",
+          "Do 10 minutes of gentle stretching or mobility work.",
+          "Prioritize hydration, protein intake, and 7–9 hours of sleep.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "exercising-while-fasting-in-ramadan",
+    title: "Exercising While Fasting in Ramadan: Timing, Hydration & Safety",
+    seoTitle: "Working Out During Ramadan: Best Times & Safety Tips",
+    seoDescription:
+      "Practical advice on exercising safely while fasting in Ramadan—best workout windows, hydration between Iftar and Suhoor, and adjusting intensity.",
+    excerpt:
+      "Stay active safely during Ramadan by choosing the right workout window, lowering intensity slightly, and planning hydration and protein between Iftar and Suhoor.",
+    category: "Recovery",
+    readTime: "6 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Water Intake Calculator",
+      href: "/calculators/water-intake",
+      note: "Plan steady fluid intake between Iftar and Suhoor.",
+    },
+    sections: [
+      {
+        heading: "Best Times to Train While Fasting",
+        paragraphs: [
+          "Pick the window that matches your energy, schedule, and ability to rehydrate afterward.",
+        ],
+        bullets: [
+          "Right after Iftar (light meal first): Eat dates and water, pray Maghrib, do a moderate session, then eat your main meal.",
+          "Late evening after Taraweeh: Best if you want full hydration and energy for heavier strength training.",
+          "Right before Iftar: Keep sessions very light (easy walk or short mobility) so you can drink immediately afterward.",
+        ],
+      },
+      {
+        heading: "Adjust Volume & Focus on Maintenance",
+        paragraphs: [
+          "Ramadan is generally a great time to maintain strength and build consistency rather than chasing personal records. Reduce total sets by 20–30% if you feel fatigued, and break fluids steadily between Iftar and Suhoor rather than drinking everything at once.",
+          "If you have diabetes, blood pressure conditions, or other health concerns, consult a doctor before exercising while fasting.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string): GuideArticle | undefined {
