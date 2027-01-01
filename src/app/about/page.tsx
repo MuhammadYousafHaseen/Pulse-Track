@@ -1,211 +1,195 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  Activity,
-  BarChart3,
-  Droplets,
-  Dumbbell,
-  Goal,
-  Salad,
-  Weight,
+  ArrowRight,
+  BookOpen,
+  Calculator,
+  Code2,
+  Mail,
+  ShieldCheck,
+  User,
 } from "lucide-react";
 
-import LegalPageLayout, {
-  LegalSection,
-} from "@/components/layout/LegalPageLayout";
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "About Us",
-  description:
-    "Learn about PulseTrack, our mission to make personal workout, nutrition, hydration, weight, and goal tracking simple and accessible for everyday individuals.",
+  title: `About ${siteConfig.name} — Creator & Editorial Mission`,
+  description: `Learn who builds ${siteConfig.name}, why our guides and calculators are free and public, and how we keep our fitness content honest and transparent.`,
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     title: `About ${siteConfig.name}`,
-    description:
-      "Learn about PulseTrack, our mission, core fitness tracking features, and commitment to transparent, user-first health tracking.",
+    description: `Meet the independent creator behind ${siteConfig.name}, our editorial standards, and our non-medical disclaimer.`,
     url: `${siteConfig.url}/about`,
   },
 };
 
-const capabilities = [
-  {
-    icon: Dumbbell,
-    title: "Workout & Exercise Logging",
-    text: "Record exercises, sets, reps, duration, and estimated calories burned across strength training, cardio, and general fitness sessions.",
-  },
-  {
-    icon: Salad,
-    title: "Nutrition & Calorie Tracking",
-    text: "Log daily meals and keep an eye on calories, protein, carbohydrates, and fats to align your diet with your fitness targets.",
-  },
-  {
-    icon: Droplets,
-    title: "Daily Hydration Tracking",
-    text: "Track water intake against a personalized daily hydration target to stay consistent throughout the day.",
-  },
-  {
-    icon: Weight,
-    title: "Weight & BMI Progress",
-    text: "Monitor body weight entries over time alongside calculated BMI so you can spot realistic, steady trends.",
-  },
-  {
-    icon: Goal,
-    title: "Personal Fitness Goals",
-    text: "Create structured goals for weight loss, muscle gain, or maintaining fitness, and review progress as you log activity.",
-  },
-  {
-    icon: BarChart3,
-    title: "Visual Progress Analytics",
-    text: "Review clear charts and summaries inside your private dashboard to understand consistency, streaks, and weekly trends.",
-  },
-];
-
 export default function AboutPage() {
   return (
-    <LegalPageLayout
-      eyebrow={`About ${siteConfig.name}`}
-      title="Built to Make Everyday Fitness Tracking Simple"
-      description={`${siteConfig.name} helps individuals stay consistent with workouts, nutrition, hydration, body metrics, and personal health goals in one straightforward dashboard.`}
-      showLastUpdated={false}
-    >
-      <LegalSection title="Our Mission">
-        <p>
-          Building healthier habits rarely fails from a lack of motivation — it
-          usually stalls when tracking feels scattered across notebooks,
-          spreadsheets, and complicated apps. Our mission with{" "}
-          <strong className="text-white">{siteConfig.name}</strong> is to bring
-          the essentials of personal fitness tracking together in a fast,
-          focused web platform that anyone can understand and use every day.
-        </p>
-        <p>
-          Whether you are starting your first routine or logging structured
-          training weeks, {siteConfig.name} gives you clear visibility into what
-          you actually did, ate, drank, and achieved — so your progress is based
-          on real logs rather than guesswork.
-        </p>
-      </LegalSection>
+    <>
+      <Navbar />
 
-      <LegalSection title="Who PulseTrack Is For">
-        <ul className="list-disc space-y-2 pl-5">
-          <li>
-            <strong className="text-white">Beginners</strong> looking for a
-            simple exercise log and daily hydration/calorie habits without
-            overwhelming setup.
-          </li>
-          <li>
-            <strong className="text-white">Gym &amp; strength enthusiasts</strong>{" "}
-            tracking sets, reps, workout history, and consistency over time.
-          </li>
-          <li>
-            <strong className="text-white">Weight management users</strong>{" "}
-            balancing daily calories, macros, water intake, and weight trends.
-          </li>
-          <li>
-            <strong className="text-white">Busy individuals</strong> who want
-            one clean place on desktop or mobile to check goals in seconds.
-          </li>
-        </ul>
-      </LegalSection>
+      <main className="relative flex-1 overflow-hidden bg-black pb-20 pt-28 text-white">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(59,130,246,0.15),transparent_30%),radial-gradient(circle_at_bottom_right,rgba(34,197,94,0.15),transparent_30%)]" />
 
-      <LegalSection title="What You Can Track">
-        <div className="mt-2 grid grid-cols-1 gap-4 sm:grid-cols-2">
-          {capabilities.map((item) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={item.title}
-                className="rounded-2xl border border-blue-500/15 bg-black/40 p-4"
-              >
-                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-r from-blue-600 to-green-500">
-                  <Icon className="h-5 w-5 text-white" />
-                </div>
-                <h3 className="text-base font-semibold text-white">
-                  {item.title}
-                </h3>
-                <p className="mt-1.5 text-sm leading-6 text-gray-400">
-                  {item.text}
+        <div className="relative mx-auto max-w-4xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <header>
+            <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-500/20 bg-white/5 px-4 py-1.5 text-xs font-medium uppercase tracking-wider text-green-400 backdrop-blur-xl">
+              <ShieldCheck className="h-3.5 w-3.5" />
+              About &amp; Transparency
+            </div>
+
+            <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl md:text-5xl">
+              About {siteConfig.name}
+            </h1>
+
+            <p className="mt-4 max-w-3xl text-base leading-7 text-gray-400 sm:text-lg">
+              {siteConfig.name} is an independent, free-to-use fitness journal,
+              calculator hub, and workout tracking web app built to make
+              everyday health habits simpler and more transparent.
+            </p>
+          </header>
+
+          {/* WHO BUILDS IT */}
+          <section className="rounded-3xl border border-blue-500/20 bg-white/5 p-6 backdrop-blur-xl sm:p-8">
+            <div className="mb-4 flex items-center gap-3">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-blue-500/20 bg-blue-500/10 text-cyan-400">
+                <User className="h-5 w-5" />
+              </div>
+              <div>
+                <h2 className="text-xl font-bold text-white">
+                  Who Builds {siteConfig.name}
+                </h2>
+                <p className="text-xs text-gray-400">
+                  Independent Creator &amp; Developer
                 </p>
               </div>
-            );
-          })}
-        </div>
-      </LegalSection>
+            </div>
 
-      <LegalSection title="Pricing &amp; Future Development">
-        <p>
-          {siteConfig.name} is currently{" "}
-          <strong className="text-white">free to use</strong> for individual
-          accounts. We are actively developing optional advanced tracking and
-          analytics features planned as future premium upgrades for users who
-          want deeper insights. Core tracking tools remain straightforward and
-          accessible.
-        </p>
-      </LegalSection>
+            <div className="space-y-4 text-sm leading-7 text-gray-300 sm:text-base">
+              <p>
+                {siteConfig.name} is designed, written, and maintained by{" "}
+                <strong className="text-white">Muhammad Yousaf</strong>—a
+                Computer Science student at the Virtual University of Pakistan,
+                a 7th-grade school teacher, and an independent web developer
+                working with Next.js and modern web technologies.
+              </p>
+              <p>
+                I started {siteConfig.name} because most fitness sites hide
+                basic calculators behind paywalls, flood beginners with
+                unrealistic promises, or push expensive supplements over simple
+                consistency. The goal here is the opposite: practical, no-login
+                guides and straightforward tools that anyone can use on a phone
+                or laptop.
+              </p>
+            </div>
+          </section>
 
-      <LegalSection title="Health Transparency">
-        <p>
-          {siteConfig.name} is a personal fitness logging and informational tool,
-          not a medical device or healthcare provider. It does not diagnose,
-          treat, or prevent any medical condition. Always consult a qualified
-          physician or licensed fitness professional before starting a new
-          exercise or nutrition program. Read our full{" "}
-          <Link
-            href="/disclaimer"
-            className="text-green-400 underline-offset-4 hover:underline"
-          >
-            Health &amp; Fitness Disclaimer
-          </Link>
-          .
-        </p>
-      </LegalSection>
+          {/* WHAT WE DO & STANDARDS */}
+          <section className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            <article className="rounded-3xl border border-blue-500/20 bg-white/5 p-6 backdrop-blur-xl">
+              <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl border border-blue-500/20 bg-blue-500/10 text-cyan-400">
+                <BookOpen className="h-5 w-5" />
+              </div>
+              <h2 className="text-lg font-bold text-white">
+                How Content Is Created
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-gray-400">
+                Articles are written in plain language for beginners and busy
+                people, drawing on public-domain health references such as the
+                CDC, health.gov, and MedlinePlus—with clear sources and an
+                updated date on every guide.
+              </p>
+            </article>
 
-      <LegalSection title="Who Runs PulseTrack">
-        <p>
-          {siteConfig.name} is independently built and operated by{" "}
-          <strong className="text-white">{siteConfig.owner}</strong>, based in{" "}
-          {siteConfig.address.full}. We believe in transparent policies and
-          direct support for every user.
-        </p>
-        <div className="mt-3 rounded-2xl border border-green-500/20 bg-black/40 p-4 text-sm">
-          <p className="flex items-center gap-2 font-medium text-green-400">
-            <Activity className="h-4 w-4" />
-            Reach Out Anytime
-          </p>
-          <p className="mt-2 text-gray-300">
-            Email:{" "}
-            <a
-              href={`mailto:${siteConfig.email}`}
-              className="text-cyan-400 hover:underline"
-            >
-              {siteConfig.email}
-            </a>
-          </p>
-          <p className="mt-1 text-gray-300">Phone: {siteConfig.phone}</p>
+            <article className="rounded-3xl border border-blue-500/20 bg-white/5 p-6 backdrop-blur-xl">
+              <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl border border-green-500/20 bg-green-500/10 text-green-400">
+                <Calculator className="h-5 w-5" />
+              </div>
+              <h2 className="text-lg font-bold text-white">
+                Transparent Formulas
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-gray-400">
+                Every calculator (BMI, Daily Calories/TDEE, One-Rep Max, and
+                Water Intake) explains the exact formula used and its
+                limitations on our{" "}
+                <Link
+                  href="/methodology"
+                  className="text-cyan-400 hover:underline"
+                >
+                  Methodology
+                </Link>{" "}
+                page.
+              </p>
+            </article>
+
+            <article className="rounded-3xl border border-blue-500/20 bg-white/5 p-6 backdrop-blur-xl">
+              <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl border border-blue-500/20 bg-blue-500/10 text-cyan-400">
+                <Code2 className="h-5 w-5" />
+              </div>
+              <h2 className="text-lg font-bold text-white">
+                Built Openly &amp; Privacy-First
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-gray-400">
+                You never need an account to read guides or use calculators.
+                Creating a free account is only for saving your personal workout,
+                calorie, and hydration logs.
+              </p>
+            </article>
+
+            <article className="rounded-3xl border border-blue-500/20 bg-white/5 p-6 backdrop-blur-xl">
+              <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl border border-green-500/20 bg-green-500/10 text-green-400">
+                <ShieldCheck className="h-5 w-5" />
+              </div>
+              <h2 className="text-lg font-bold text-white">
+                Not Medical Advice
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-gray-400">
+                I am a developer and educator—not a doctor, dietitian, or
+                certified medical professional. Everything on {siteConfig.name}{" "}
+                is for general educational purposes only. Read our{" "}
+                <Link
+                  href="/disclaimer"
+                  className="text-cyan-400 hover:underline"
+                >
+                  Health Disclaimer
+                </Link>
+                .
+              </p>
+            </article>
+          </section>
+
+          {/* CONTACT CTA */}
+          <section className="rounded-3xl border border-blue-500/20 bg-white/5 p-6 backdrop-blur-xl sm:p-8">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div className="flex items-start gap-3">
+                <Mail className="mt-0.5 h-5 w-5 text-cyan-400" />
+                <div>
+                  <h2 className="text-lg font-bold text-white">
+                    Spot an Error or Have a Suggestion?
+                  </h2>
+                  <p className="mt-1 text-sm text-gray-400">
+                    Feedback, corrections, and topic requests are always welcome.
+                  </p>
+                </div>
+              </div>
+
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-1.5 rounded-full bg-linear-to-r from-blue-600 to-green-500 px-6 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
+              >
+                Contact Me
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+          </section>
         </div>
-        <div className="mt-5 flex flex-wrap gap-3 pt-1">
-          <Link
-            href="/auth/register"
-            className="inline-flex items-center rounded-full bg-gradient-to-r from-blue-600 to-green-500 px-6 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
-          >
-            Create Free Account
-          </Link>
-          <Link
-            href="/contact"
-            className="inline-flex items-center rounded-full border border-blue-500/30 bg-white/5 px-6 py-2.5 text-sm font-medium text-white transition hover:bg-white/10"
-          >
-            Contact Us
-          </Link>
-          <Link
-            href="/privacy-policy"
-            className="inline-flex items-center rounded-full border border-blue-500/20 px-6 py-2.5 text-sm font-medium text-gray-300 transition hover:text-cyan-400"
-          >
-            Privacy Policy
-          </Link>
-        </div>
-      </LegalSection>
-    </LegalPageLayout>
+      </main>
+
+      <Footer />
+    </>
   );
 }

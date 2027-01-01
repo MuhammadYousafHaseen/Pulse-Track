@@ -217,6 +217,7 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
           </p>
+          
 
           <div className="flex flex-wrap items-center justify-center gap-5">
             <Link

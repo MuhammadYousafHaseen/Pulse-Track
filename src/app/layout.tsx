@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import ToastListener from "@/components/ToastListener";
+import CookieConsentBanner from "@/components/layout/CookieConsentBanner";
 
 import "./globals.css";
 
@@ -106,6 +107,8 @@ export default function RootLayout({
           <ToastListener />
           {children}
         </AuthSessionProvider>
+        {/* Inside <body>, after {children} */}
+<CookieConsentBanner />
       </body>
     </html>
   );
