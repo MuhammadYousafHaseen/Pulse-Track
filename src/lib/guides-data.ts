@@ -1064,6 +1064,201 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       },
     ],
   },
+  {
+    slug: "how-much-exercise-do-adults-need-each-week",
+    title: "How Much Exercise Do Adults Need Each Week? (Simple Guide)",
+    seoTitle: "How Much Exercise Do Adults Need Per Week?",
+    seoDescription:
+      "Learn the standard weekly target for cardio and strength training—150 minutes of moderate activity plus 2 strength days—and how to split it up easily.",
+    excerpt:
+      "You do not need to live in the gym to stay healthy. Here is the simple weekly blueprint for cardio and strength training.",
+    category: "Training",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories",
+      note: "Match your weekly activity level to a realistic calorie target.",
+    },
+    sources: [
+      {
+        label: "CDC — Adult Physical Activity Overview",
+        url: "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "The Core Weekly Benchmark",
+        paragraphs: [
+          "Public health guidelines recommend that adults aim for at least 150 minutes of moderate-intensity aerobic activity each week (such as brisk walking), plus muscle-strengthening activities targeting major muscle groups on 2 or more days per week.",
+        ],
+      },
+      {
+        heading: "Easy Ways to Split 150 Minutes",
+        paragraphs: [
+          "You do not need to do it all in long workouts. Short, consistent blocks count just the same.",
+        ],
+        bullets: [
+          "30 minutes of brisk walking, 5 days a week.",
+          "Two 15-minute walks a day (morning and after dinner).",
+          "Pair 2 full-body strength sessions with regular weekend walks.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-much-protein-do-active-people-need",
+    title: "How Much Protein Do Active People Actually Need Each Day?",
+    seoTitle: "How Much Protein Do You Need Per Day for Fitness?",
+    seoDescription:
+      "A practical, no-hype guide to daily protein intake for beginners, fat loss, and muscle gain—using everyday whole foods rather than expensive tubs.",
+    excerpt:
+      "Stop guessing about protein shakes. Learn how to estimate a practical daily protein range and hit it with regular meals.",
+    category: "Nutrition",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories",
+      note: "Balance your daily protein intake within your overall calorie target.",
+    },
+    sources: [
+      {
+        label: "MedlinePlus — Dietary Proteins",
+        url: "https://medlineplus.gov/dietaryproteins.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "Simple Daily Protein Targets",
+        paragraphs: [
+          "Sedentary adults need less protein than people lifting weights or running regularly. Active individuals generally do well spreading protein across 3 to 4 meals each day so it supports muscle repair and keeps hunger under control.",
+        ],
+      },
+      {
+        heading: "Easy Habit: Anchor Every Meal",
+        paragraphs: [
+          "Instead of tracking every single gram forever, make sure every main meal includes a clear protein source such as eggs, chicken, fish, lentils (daal), chickpeas, beans, or plain yogurt (dahi).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "dumbbell-only-full-body-workout-at-home",
+    title: "Dumbbell-Only Full-Body Workout You Can Do at Home",
+    seoTitle: "Dumbbell-Only Full-Body Home Workout Plan",
+    seoDescription:
+      "A complete full-body home workout using just one pair of dumbbells—ideal for building strength without a gym membership.",
+    excerpt:
+      "One pair of adjustable dumbbells is enough to train every major muscle group at home. Follow this simple 3-day routine.",
+    category: "Home Workouts",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open One-Rep Max (1RM) Calculator",
+      href: "/calculators/one-rep-max",
+      note: "Estimate your strength safely as you add reps with your dumbbells.",
+    },
+    sections: [
+      {
+        heading: "The 5-Exercise Dumbbell Routine",
+        paragraphs: [
+          "Warm up for 5 minutes, perform 3 controlled sets of 8–12 reps per exercise, and rest 60–90 seconds between sets.",
+        ],
+        bullets: [
+          "Dumbbell Goblet Squat",
+          "Dumbbell Floor Press (or Bench Press)",
+          "One-Arm Dumbbell Row (each side)",
+          "Dumbbell Romanian Deadlift (RDL)",
+          "Seated or Standing Dumbbell Shoulder Press",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "cool-down-and-stretching-guide-after-workouts",
+    title: "Cool-Down & Stretching Guide After Your Workout",
+    seoTitle: "5-Minute Post-Workout Cool-Down & Stretching Guide",
+    seoDescription:
+      "Bring your heart rate down smoothly and ease tight muscles with this quick 5-minute cool-down and static stretching routine.",
+    excerpt:
+      "Spend five calm minutes after training to transition smoothly into recovery and keep stiff joints feeling mobile.",
+    category: "Recovery",
+    readTime: "4 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Water Intake Calculator",
+      href: "/calculators/water-intake",
+      note: "Rehydrate after your workout to support recovery.",
+    },
+    sections: [
+      {
+        heading: "5-Minute Post-Workout Sequence",
+        paragraphs: [
+          "Never force a stretch to the point of sharp pain—aim for gentle tension and slow breathing.",
+        ],
+        bullets: [
+          "Slow walk for 1–2 minutes until breathing settles.",
+          "Hamstring stretch — 30 seconds per leg.",
+          "Standing quad stretch — 30 seconds per leg.",
+          "Doorway chest stretch — 30 seconds.",
+          "Child's pose or gentle lower-back stretch — 45 seconds.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "what-is-a-calorie-deficit-explained",
+    title: "What Is a Calorie Deficit? (Simple Explanation & Examples)",
+    seoTitle: "What Is a Calorie Deficit? Simple Guide for Beginners",
+    seoDescription:
+      "Understand what a calorie deficit really means, how big it should be for safe fat loss, and common mistakes that stall progress.",
+    excerpt:
+      "A calorie deficit sounds technical, but it simply means eating slightly less energy than your body burns each day. Here is how to apply it sensibly.",
+    category: "Fat Loss",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories",
+      note: "Calculate your maintenance calories and a moderate deficit in seconds.",
+    },
+    sources: [
+      {
+        label: "CDC — Losing Weight",
+        url: "https://www.cdc.gov/healthy-weight-growth/losing-weight/index.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "How a Deficit Works in Practice",
+        paragraphs: [
+          "Your maintenance calories are the amount of energy you need to keep your weight roughly steady. Eating 300 to 500 calories below that number creates a sustainable deficit without extreme hunger or muscle loss.",
+        ],
+      },
+      {
+        heading: "Common Mistakes to Avoid",
+        paragraphs: [
+          "Watch out for these three traps that often surprise beginners:",
+        ],
+        bullets: [
+          "Cutting calories too low right away, which leads to fatigue and binge eating.",
+          "Forgetting liquid calories (sugary tea, sodas, juices) and extra cooking oil.",
+          "Giving up after 5 days because the morning scale moved up from normal water weight.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string): GuideArticle | undefined {

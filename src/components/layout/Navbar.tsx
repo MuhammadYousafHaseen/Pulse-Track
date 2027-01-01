@@ -125,39 +125,36 @@ export default function Navbar() {
           <div className="hidden items-center gap-6 md:flex">
             {!session && (
               <>
-                <button
-                  onClick={() => handleScrollToSection("features")}
-                  className="text-sm font-medium text-gray-300 hover:text-green-400"
+                <Link
+                  href="/features"
+                  className="text-sm font-medium text-gray-300 transition hover:text-green-400"
                 >
                   Features
-                </button>
+                </Link>
                 <Link
                   href="/guides"
-                  className={`text-sm font-medium transition ${
-                    pathname.startsWith("/guides")
+                  className={`text-sm font-medium transition ${pathname.startsWith("/guides")
                       ? "text-green-400"
                       : "text-gray-300 hover:text-green-400"
-                  }`}
+                    }`}
                 >
                   Guides
                 </Link>
                 <Link
                   href="/about"
-                  className={`text-sm font-medium transition ${
-                    pathname === "/about"
+                  className={`text-sm font-medium transition ${pathname === "/about"
                       ? "text-green-400"
                       : "text-gray-300 hover:text-green-400"
-                  }`}
+                    }`}
                 >
                   About
                 </Link>
                 <Link
                   href="/contact"
-                  className={`text-sm font-medium transition ${
-                    pathname === "/contact"
+                  className={`text-sm font-medium transition ${pathname === "/contact"
                       ? "text-green-400"
                       : "text-gray-300 hover:text-green-400"
-                  }`}
+                    }`}
                 >
                   Contact
                 </Link>
@@ -172,11 +169,10 @@ export default function Navbar() {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition ${
-                      isActive
+                    className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition ${isActive
                         ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
                         : "text-gray-300 hover:bg-blue-500/10 hover:text-green-400"
-                    }`}
+                      }`}
                   >
                     {link.icon}
                     {link.label}
@@ -272,11 +268,10 @@ export default function Navbar() {
                         router.push("/guides");
                         closeMobileMenu();
                       }}
-                      className={`justify-start ${
-                        pathname.startsWith("/guides")
+                      className={`justify-start ${pathname.startsWith("/guides")
                           ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
                           : "text-gray-200 hover:bg-blue-500/10 hover:text-green-400"
-                      }`}
+                        }`}
                     >
                       Guides
                     </Button>
@@ -286,11 +281,10 @@ export default function Navbar() {
                         router.push("/about");
                         closeMobileMenu();
                       }}
-                      className={`justify-start ${
-                        pathname === "/about"
+                      className={`justify-start ${pathname === "/about"
                           ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
                           : "text-gray-200 hover:bg-blue-500/10 hover:text-green-400"
-                      }`}
+                        }`}
                     >
                       About
                     </Button>
@@ -300,11 +294,10 @@ export default function Navbar() {
                         router.push("/contact");
                         closeMobileMenu();
                       }}
-                      className={`justify-start ${
-                        pathname === "/contact"
+                      className={`justify-start ${pathname === "/contact"
                           ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
                           : "text-gray-200 hover:bg-blue-500/10 hover:text-green-400"
-                      }`}
+                        }`}
                     >
                       Contact
                     </Button>
@@ -323,11 +316,10 @@ export default function Navbar() {
                           router.push(link.href);
                           closeMobileMenu();
                         }}
-                        className={`justify-start gap-2 ${
-                          isActive
+                        className={`justify-start gap-2 ${isActive
                             ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
                             : "text-gray-200 hover:bg-blue-500/10 hover:text-green-400"
-                        }`}
+                          }`}
                       >
                         {link.icon}
                         {link.label}

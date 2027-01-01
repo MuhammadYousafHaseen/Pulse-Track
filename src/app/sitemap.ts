@@ -9,6 +9,7 @@ const STATIC_ROUTES: Array<{
   priority: number;
 }> = [
   { path: "", changeFrequency: "weekly", priority: 1.0 },
+  { path: "/features", changeFrequency: "monthly", priority: 0.8 },
   { path: "/guides", changeFrequency: "weekly", priority: 0.9 },
   { path: "/calculators", changeFrequency: "weekly", priority: 0.9 },
   { path: "/calculators/bmi", changeFrequency: "monthly", priority: 0.8 },
