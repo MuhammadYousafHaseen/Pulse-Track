@@ -74,7 +74,7 @@ export default function AboutPage() {
                 {siteConfig.name} is designed, written, and maintained by{" "}
                 <strong className="text-white">Muhammad Yousaf</strong>—a
                 Computer Science student at the Virtual University of Pakistan,
-                a 7th-grade school teacher, and an independent web developer
+                a 10th-grade school teacher, and an independent web developer
                 working with Next.js and modern web technologies.
               </p>
               <p>
