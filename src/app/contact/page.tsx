@@ -77,7 +77,7 @@ export default function ContactPage() {
               <span className="text-sm font-semibold">Response Time</span>
             </div>
             <p className="mt-2 text-sm leading-6 text-gray-300">
-              We typically respond to emails within{" "}
+              We typically respond to inquiries within{" "}
               <strong className="text-white">24–48 business hours</strong>{" "}
               (Monday–Saturday, Pakistan Standard Time).
             </p>
@@ -87,9 +87,9 @@ export default function ContactPage() {
 
       <LegalSection title="Send a Message">
         <p className="text-gray-400">
-          Fill out the form below to compose a pre-addressed email to{" "}
-          <strong className="text-white">{siteConfig.email}</strong> in your
-          default email client.
+          Fill out the form below to send your message directly to our team, or
+          email us anytime at{" "}
+          <strong className="text-white">{siteConfig.email}</strong>.
         </p>
         <div className="pt-2">
           <ContactForm />

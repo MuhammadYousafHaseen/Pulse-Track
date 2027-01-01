@@ -100,9 +100,6 @@ export default async function GuideDetailPage({ params }: PageProps) {
   if (article.imageUrl) {
     articleJsonLd.image = `${siteConfig.url}${article.imageUrl}`;
   }
-  if (article.imageUrl) {
-    articleJsonLd.image = `${siteConfig.url}${article.imageUrl}`;
-  }
 
   // Google Structured Data for FAQs
   const faqJsonLd = article.faqs

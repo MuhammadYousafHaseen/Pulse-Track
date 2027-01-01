@@ -49,7 +49,7 @@ export default function WorkoutsHero() {
         <div className="w-full rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-md md:max-w-xs">
           
           <h2 className="text-lg font-semibold text-white">
-            Today's Goal
+            Today&apos;s Goal
           </h2>
 
           <p className="mt-2 text-sm text-gray-300">
@@ -68,7 +68,7 @@ export default function WorkoutsHero() {
           </div>
 
           <button className="mt-5 w-full rounded-xl bg-green-500 px-4 py-3 text-sm font-semibold text-black transition hover:bg-green-400">
-            Log Today's Workout
+            Log Today&apos;s Workout
           </button>
         </div>
       </div>
