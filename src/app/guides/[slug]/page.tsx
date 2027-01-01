@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, Calculator, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowRight, Calculator, Clock, HelpCircle, Table, User } from "lucide-react";
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -28,6 +29,10 @@ export async function generateMetadata({
     };
   }
 
+  const articleImage = article.imageUrl
+    ? `${siteConfig.url}${article.imageUrl}`
+    : undefined;
+
   return {
     title: article.seoTitle,
     description: article.seoDescription,
@@ -42,11 +47,13 @@ export async function generateMetadata({
       publishedTime: article.publishedAt,
       modifiedTime: article.updatedAt,
       authors: [article.author],
+      images: articleImage ? [{ url: articleImage, alt: article.imageAlt || article.title }] : undefined,
     },
     twitter: {
       card: "summary_large_image",
       title: article.seoTitle,
       description: article.seoDescription,
+      images: articleImage ? [articleImage] : undefined,
     },
   };
 }
@@ -59,7 +66,19 @@ export default async function GuideDetailPage({ params }: PageProps) {
     notFound();
   }
 
-  const articleJsonLd = {
+  // Google Structured Data for Article
+  const articleJsonLd: {
+    "@context": string;
+    "@type": string;
+    headline: string;
+    description: string;
+    author: { "@type": string; name: string };
+    publisher: { "@type": string; name: string; url: string };
+    datePublished: string;
+    dateModified: string;
+    mainEntityOfPage: string;
+    image?: string;
+  } = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: article.seoTitle,
@@ -77,6 +96,29 @@ export default async function GuideDetailPage({ params }: PageProps) {
     dateModified: article.updatedAt,
     mainEntityOfPage: `${siteConfig.url}/guides/${article.slug}`,
   };
+
+  if (article.imageUrl) {
+    articleJsonLd.image = `${siteConfig.url}${article.imageUrl}`;
+  }
+  if (article.imageUrl) {
+    articleJsonLd.image = `${siteConfig.url}${article.imageUrl}`;
+  }
+
+  // Google Structured Data for FAQs
+  const faqJsonLd = article.faqs
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: article.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      }
+    : null;
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -114,6 +156,12 @@ export default async function GuideDetailPage({ params }: PageProps) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
         />
+        {faqJsonLd && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+          />
+        )}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -122,13 +170,13 @@ export default async function GuideDetailPage({ params }: PageProps) {
         <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/guides"
-            className="mb-8 inline-flex items-center gap-2 text-sm text-gray-400 transition hover:text-green-400"
+            className="mb-6 inline-flex items-center gap-2 text-sm text-gray-400 transition hover:text-green-400"
           >
             <ArrowLeft className="h-4 w-4" />
             Back to Guides
           </Link>
 
-          <header className="mb-10">
+          <header className="mb-8">
             <span className="inline-flex rounded-full border border-blue-500/20 bg-white/5 px-4 py-1.5 text-xs font-medium uppercase tracking-wider text-green-400">
               {article.category}
             </span>
@@ -154,7 +202,22 @@ export default async function GuideDetailPage({ params }: PageProps) {
             </div>
           </header>
 
+          {/* FEATURED IMAGE */}
+          {article.imageUrl && (
+            <div className="relative mb-10 overflow-hidden rounded-3xl border border-blue-500/20 bg-white/5 aspect-video">
+              <Image
+                src={article.imageUrl}
+                alt={article.imageAlt || article.title}
+                fill
+                priority
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 85vw, 900px"
+              />
+            </div>
+          )}
+
           <article className="space-y-8 rounded-3xl border border-blue-500/20 bg-white/5 p-6 text-gray-300 backdrop-blur-xl sm:p-10">
+            {/* CONTENT SECTIONS */}
             {article.sections.map((section) => (
               <section
                 key={section.heading}
@@ -181,6 +244,49 @@ export default async function GuideDetailPage({ params }: PageProps) {
               </section>
             ))}
 
+            {/* DATA TABLE */}
+            {article.table && (
+              <section className="space-y-3 border-t border-blue-500/10 pt-6">
+                <div className="flex items-center gap-2">
+                  <Table className="h-5 w-5 text-green-400" />
+                  <h2 className="text-xl font-bold text-white sm:text-2xl">
+                    {article.table.caption || "Key Reference Data"}
+                  </h2>
+                </div>
+                <div className="overflow-x-auto rounded-2xl border border-blue-500/20 bg-black/40">
+                  <table className="w-full text-left border-collapse text-sm">
+                    <thead>
+                      <tr className="border-b border-blue-500/20 bg-white/5">
+                        {article.table.headers.map((header, idx) => (
+                          <th
+                            key={idx}
+                            className="px-4 py-3.5 font-semibold text-white"
+                          >
+                            {header}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-blue-500/10">
+                      {article.table.rows.map((row, rowIdx) => (
+                        <tr
+                          key={rowIdx}
+                          className="transition hover:bg-white/5"
+                        >
+                          {row.map((cell, cellIdx) => (
+                            <td key={cellIdx} className="px-4 py-3 text-gray-300">
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            )}
+
+            {/* RELATED CALCULATOR BOX */}
             {article.relatedCalculator && (
               <div className="rounded-2xl border border-green-500/30 bg-green-500/5 p-5">
                 <div className="flex flex-wrap items-center justify-between gap-4">
@@ -206,6 +312,34 @@ export default async function GuideDetailPage({ params }: PageProps) {
               </div>
             )}
 
+            {/* FAQS SECTION */}
+            {article.faqs && article.faqs.length > 0 && (
+              <section className="space-y-4 border-t border-blue-500/10 pt-6">
+                <div className="flex items-center gap-2">
+                  <HelpCircle className="h-5 w-5 text-cyan-400" />
+                  <h2 className="text-xl font-bold text-white sm:text-2xl">
+                    Frequently Asked Questions
+                  </h2>
+                </div>
+                <div className="space-y-4">
+                  {article.faqs.map((faq, idx) => (
+                    <div
+                      key={idx}
+                      className="rounded-2xl border border-blue-500/20 bg-black/30 p-4 sm:p-5"
+                    >
+                      <h3 className="font-semibold text-white sm:text-base">
+                        {faq.question}
+                      </h3>
+                      <p className="mt-2 text-sm leading-6 text-gray-300">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            {/* SOURCES & CITATIONS */}
             {article.sources && article.sources.length > 0 && (
               <div className="border-t border-blue-500/10 pt-5 text-xs text-gray-400">
                 <p className="font-semibold uppercase tracking-wider text-gray-300">
