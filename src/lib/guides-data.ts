@@ -632,6 +632,223 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       },
     ],
   },
+  {
+    slug: "walking-vs-running-for-fat-loss",
+    title: "Walking vs. Running for Fat Loss: Which Is Better for Beginners?",
+    seoTitle: "Walking vs. Running for Fat Loss: Which Should You Choose?",
+    seoDescription:
+      "Compare brisk walking and running for fat loss, joint impact, recovery, and daily consistency so you can pick the cardio habit you will actually stick to.",
+    excerpt:
+      "Running burns more calories per minute, but brisk walking is easier to recover from and repeat daily. Here is how to choose—or combine both.",
+    category: "Fat Loss",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories",
+      note: "Estimate how your weekly activity level affects your daily calorie target.",
+    },
+    sources: [
+      {
+        label: "CDC — Physical Activity for a Healthy Weight",
+        url: "https://www.cdc.gov/healthy-weight-growth/physical-activity/index.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "Calorie Burn vs. Repeatability",
+        paragraphs: [
+          "Minute for minute, running burns more calories than walking because you are moving your body faster and working at a higher heart rate. However, fat loss depends on total weekly energy balance—not one intense workout.",
+          "Brisk walking puts far less stress on your knees, ankles, and recovery system, which makes it much easier to do every single day without increasing hunger sharply or skipping sessions.",
+        ],
+      },
+      {
+        heading: "When to Choose Each",
+        paragraphs: [
+          "Pick the option that fits your current fitness level, schedule, and joints.",
+        ],
+        bullets: [
+          "Choose brisk walking if you are just starting out, carrying extra weight, recovering from strength training, or short on sleep.",
+          "Choose running if you enjoy higher intensity, have limited time (20–30 minutes), and build up mileage gradually.",
+          "Best hybrid approach: Lift weights 3 days a week, walk daily, and add 1–2 easy jogs if your joints feel good.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "what-is-progressive-overload-beginners",
+    title: "What Is Progressive Overload? The Simple Rule Behind Getting Stronger",
+    seoTitle: "Progressive Overload Explained Simply for Beginners",
+    seoDescription:
+      "Learn what progressive overload is and 4 safe ways to gradually challenge your muscles—more reps, slightly more weight, better control, or extra sets.",
+    excerpt:
+      "Your body only adapts when you give it a slightly bigger challenge over time. Learn how to apply progressive overload without sacrificing form.",
+    category: "Training",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open One-Rep Max (1RM) Calculator",
+      href: "/calculators/one-rep-max",
+      note: "Track your estimated 1RM over time as your working sets improve.",
+    },
+    sections: [
+      {
+        heading: "More Than Just Adding Weight",
+        paragraphs: [
+          "Many beginners think progressive overload means piling heavier plates onto the bar every workout. In reality, jumping up in weight too fast usually breaks your form and stalls progress.",
+        ],
+      },
+      {
+        heading: "Four Safe Ways to Progress",
+        paragraphs: [
+          "Keep a simple workout log and aim to nudge just one variable forward when your current sets feel solid.",
+        ],
+        bullets: [
+          "Add Reps: Turn 3 sets of 8 reps into 3 sets of 10 or 12 with the same weight.",
+          "Add Small Weight: Once you hit the top of your rep range cleanly, increase weight by the smallest increment available.",
+          "Improve Control: Slow down the lowering phase of each rep or pause briefly at the bottom.",
+          "Add a Set: Occasionally move from 2 sets to 3 sets on a key exercise when recovery feels good.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "what-to-eat-before-and-after-a-workout",
+    title: "What to Eat Before and After a Workout (Simple, Everyday Foods)",
+    seoTitle: "Pre- and Post-Workout Meals: Simple Everyday Guide",
+    seoDescription:
+      "Practical ideas for what to eat before and after your workout using simple carbs and protein—no expensive pre-workout supplements required.",
+    excerpt:
+      "You do not need fancy powders to fuel a great session. Here are easy, affordable pre- and post-workout food combinations.",
+    category: "Nutrition",
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories",
+      note: "Fit your pre- and post-workout meals comfortably into your daily calorie target.",
+    },
+    sources: [
+      {
+        label: "MedlinePlus — Nutrition and Exercise",
+        url: "https://medlineplus.gov/nutritionforathletes.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "Before Your Workout (1–2 Hours Prior)",
+        paragraphs: [
+          "Focus on easy-to-digest carbohydrates for steady energy and a moderate amount of protein. Keep heavy fats and very spicy foods low right before training so your stomach stays comfortable.",
+        ],
+        bullets: [
+          "1–2 bananas with a glass of milk or a spoon of peanut butter.",
+          "Oats cooked in milk or water topped with fruit.",
+          "1–2 slices of toast with boiled eggs.",
+        ],
+      },
+      {
+        heading: "After Your Workout (Within a Few Hours)",
+        paragraphs: [
+          "You do not need to panic about a strict 30-minute window. Eating a balanced meal containing protein and carbs within a few hours supports muscle repair and refills energy stores.",
+        ],
+        bullets: [
+          "Grilled or lightly cooked chicken with rice or roti and vegetables.",
+          "Eggs with whole-wheat paratha (light oil) or toast.",
+          "Daal (lentils) or boiled chickpeas paired with plain yogurt (dahi) and rice.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "sleep-and-muscle-recovery-guide",
+    title: "Sleep and Muscle Recovery: Why 7–9 Hours Matters",
+    seoTitle: "How Sleep Affects Muscle Recovery & Fat Loss",
+    seoDescription:
+      "Understand how sleep influences workout performance, muscle recovery, and appetite—plus simple habits to improve sleep quality naturally.",
+    excerpt:
+      "Training while running on 4–5 hours of sleep makes workouts feel harder and cravings stronger. Learn how to protect your recovery overnight.",
+    category: "Recovery",
+    readTime: "4 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Water Intake Calculator",
+      href: "/calculators/water-intake",
+      note: "Balance daytime hydration so you recover well without waking up all night.",
+    },
+    sources: [
+      {
+        label: "CDC — About Sleep",
+        url: "https://www.cdc.gov/sleep/about/index.html",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Poor Sleep Slows Fitness Progress",
+        paragraphs: [
+          "During deep sleep, your body repairs muscle tissue stressed during training and restores mental focus. Short sleep leaves you feeling fatigued on routine lifts and can increase cravings for high-calorie snacks the next day.",
+        ],
+      },
+      {
+        heading: "Simple Habits for Better Sleep",
+        paragraphs: [
+          "Aim for a consistent 7 to 9 hours per night by improving your wind-down routine.",
+        ],
+        bullets: [
+          "Keep a regular bedtime and wake-up time, even on weekends.",
+          "Avoid strong tea or coffee late in the afternoon and evening.",
+          "Dim bright screens 30–45 minutes before bed and keep the room cool and dark.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "simple-exercises-for-desk-jobs",
+    title: "Simple Mobility Exercises for People With Desk Jobs",
+    seoTitle: "5 Simple Desk-Job Exercises for Stiff Neck, Back & Hips",
+    seoDescription:
+      "Counter long hours of sitting with 5 quick mobility and posture exercises you can do at home or during a short work break with no equipment.",
+    excerpt:
+      "Sitting for hours tightens your hips and rounds your shoulders. Take 5 minutes a day to loosen up with these easy movements.",
+    category: "Home Workouts",
+    readTime: "4 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open BMI Calculator",
+      href: "/calculators/bmi",
+      note: "Check your baseline health metrics alongside building daily movement habits.",
+    },
+    sections: [
+      {
+        heading: "Take Short Movement Breaks",
+        paragraphs: [
+          "Even if you work out for an hour in the evening, sitting motionless for 8–10 hours can leave your neck, upper back, and hips feeling stiff. Stand up for 2–3 minutes every hour whenever possible.",
+        ],
+      },
+      {
+        heading: "5-Minute Daily Desk Reset",
+        paragraphs: [
+          "Move gently through each exercise without forcing pain. If you have persistent back pain or an injury, consult a healthcare professional first.",
+        ],
+        bullets: [
+          "Chin Tucks — 10 slow reps to ease forward-head posture.",
+          "Shoulder Rolls & Scapular Squeezes — 10 reps backward, squeezing shoulder blades together.",
+          "Wall Chest Stretch — hold 20–30 seconds per side.",
+          "Standing Hip Flexor Lunge Stretch — hold 20–30 seconds per leg.",
+          "Cat-Cow (or seated torso stretches) — 8–10 smooth breaths.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string): GuideArticle | undefined {
