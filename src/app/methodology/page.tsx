@@ -7,14 +7,14 @@ import LegalPageLayout, {
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Methodology & Review Criteria",
-  description: `How ${siteConfig.name} calculates BMI, hydration baselines, calorie tracking totals, and workout progress summaries.`,
+  title: "Editorial Standards, Methodology & Review Criteria",
+  description: `How ${siteConfig.name} researches guides, fact-checks content, handles corrections, and calculates BMI, hydration, calorie, and workout metrics.`,
   alternates: {
     canonical: "/methodology",
   },
   openGraph: {
-    title: `Methodology & Review Criteria | ${siteConfig.name}`,
-    description: `Transparent formulas, assumptions, and limitations behind ${siteConfig.name}'s fitness tracking features.`,
+    title: `Editorial Standards & Methodology | ${siteConfig.name}`,
+    description: `Transparent editorial workflow, source hierarchy, correction policy, and calculator formulas behind ${siteConfig.name}.`,
     url: `${siteConfig.url}/methodology`,
   },
 };
@@ -23,8 +23,8 @@ export default function MethodologyPage() {
   return (
     <LegalPageLayout
       eyebrow="Transparency & Standards"
-      title="Methodology & Review Criteria"
-      description={`This page explains how ${siteConfig.name} summarizes your logged workouts, calories, hydration, body weight, and goals—and where the limitations lie.`}
+      title="Editorial Standards & Methodology"
+      description={`This page explains how ${siteConfig.name} researches, writes, updates, and corrects educational guides—and how our calculators and tracking formulas work.`}
     >
       <LegalSection title="1. Self-Reported Tracking Data">
         <p>
@@ -64,34 +64,76 @@ export default function MethodologyPage() {
         </p>
       </LegalSection>
 
-      <LegalSection title="5. Editorial Standards for Guides">
+      <LegalSection title="5. Editorial Standards & Research Process">
         <p>
           Articles published in our{" "}
           <Link href="/guides" className="text-cyan-400 hover:underline">
             Guides hub
           </Link>{" "}
-          are written for general education and sustainable habit-building. We
-          avoid extreme crash-diet advice and encourage consulting qualified
-          healthcare professionals for personalized medical guidance.
+          are authored and maintained by{" "}
+          <strong className="text-white">{siteConfig.owner}</strong> for general
+          education and sustainable habit-building. We do not publish
+          crash-diet advice, guaranteed weight-loss promises, or paid product
+          endorsements disguised as guides.
         </p>
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong className="text-white">Source hierarchy:</strong> Claims are
+            grounded in established public-health and sports-science
+            organisations such as the CDC, NHS, WHO, ACSM, MedlinePlus, NIDDK,
+            ISSN, and health.gov where applicable.
+          </li>
+          <li>
+            <strong className="text-white">Fact-checking:</strong> Numbers,
+            guidelines, and formulas are checked against the cited official
+            pages before publication, with clickable links listed at the bottom
+            of each guide.
+          </li>
+          <li>
+            <strong className="text-white">No clinical review claim:</strong>{" "}
+            PulseTrack guides and calculators are{" "}
+            <strong className="text-white">
+              not authored or reviewed by licensed physicians, registered
+              dietitians, or other licensed medical professionals
+            </strong>{" "}
+            unless explicitly stated. Always consult a qualified healthcare
+            professional for personal medical advice.
+          </li>
+        </ul>
       </LegalSection>
 
-      <LegalSection title="6. Feedback & Corrections">
+      <LegalSection title="6. Update Cadence & Content Correction Policy">
         <p>
-          If you spot an error in a guide or calculation, let{" "}
-          <strong className="text-white">{siteConfig.owner}</strong> know via{" "}
-          <Link href="/contact" className="text-cyan-400 hover:underline">
-            /contact
-          </Link>{" "}
-          or email{" "}
-          <a
-            href={`mailto:${siteConfig.email}`}
-            className="text-cyan-400 hover:underline"
-          >
-            {siteConfig.email}
-          </a>
-          .
+          Each guide displays both its <strong className="text-white">Published</strong>{" "}
+          and <strong className="text-white">Updated</strong> dates so readers
+          can see when content was last reviewed.
         </p>
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong className="text-white">How to report an error:</strong> If
+            you spot an inaccurate figure, broken source link, or calculation
+            issue, contact{" "}
+            <strong className="text-white">{siteConfig.owner}</strong> via{" "}
+            <Link href="/contact" className="text-cyan-400 hover:underline">
+              /contact
+            </Link>{" "}
+            or email{" "}
+            <a
+              href={`mailto:${siteConfig.email}`}
+              className="text-cyan-400 hover:underline"
+            >
+              {siteConfig.email}
+            </a>
+            .
+          </li>
+          <li>
+            <strong className="text-white">How corrections are handled:</strong>{" "}
+            Reported errors are checked against the cited primary source. When a
+            material change is made to facts, formulas, or recommendations, the
+            guide is updated and its{" "}
+            <code className="text-cyan-300">updatedAt</code> date is revised.
+          </li>
+        </ul>
       </LegalSection>
     </LegalPageLayout>
   );

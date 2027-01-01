@@ -48,8 +48,8 @@ export default function AboutPage() {
 
             <p className="mt-4 max-w-3xl text-base leading-7 text-gray-400 sm:text-lg">
               {siteConfig.name} is an independent, free-to-use fitness journal,
-              calculator hub, and workout tracking web app built to make
-              everyday health habits simpler and more transparent.
+              calculator hub, and optional workout-tracking web app built to
+              make everyday health habits simpler and more transparent.
             </p>
           </header>
 
@@ -64,7 +64,7 @@ export default function AboutPage() {
                   Who Builds {siteConfig.name}
                 </h2>
                 <p className="text-xs text-gray-400">
-                  Independent Creator &amp; Developer
+                  Independent Creator, Educator &amp; Developer
                 </p>
               </div>
             </div>
@@ -74,11 +74,11 @@ export default function AboutPage() {
                 {siteConfig.name} is designed, written, and maintained by{" "}
                 <strong className="text-white">Muhammad Yousaf</strong>—a
                 Computer Science student at the Virtual University of Pakistan,
-                a 10th-grade school teacher, and an independent web developer
-                working with Next.js and modern web technologies.
+                a school teacher, and an independent web developer working with
+                Next.js and modern web technologies.
               </p>
               <p>
-                I started {siteConfig.name} because most fitness sites hide
+                I started {siteConfig.name} because many fitness sites hide
                 basic calculators behind paywalls, flood beginners with
                 unrealistic promises, or push expensive supplements over simple
                 consistency. The goal here is the opposite: practical, no-login
@@ -99,9 +99,9 @@ export default function AboutPage() {
               </h2>
               <p className="mt-2 text-sm leading-6 text-gray-400">
                 Articles are written in plain language for beginners and busy
-                people, drawing on public-domain health references such as the
-                CDC, health.gov, and MedlinePlus—with clear sources and an
-                updated date on every guide.
+                people, drawing on public-health and sports-science references
+                such as the CDC, NHS, WHO, ACSM, MedlinePlus, and health.gov—with
+                clickable sources and published/updated dates on every guide.
               </p>
             </article>
 
@@ -120,7 +120,7 @@ export default function AboutPage() {
                   href="/methodology"
                   className="text-cyan-400 hover:underline"
                 >
-                  Methodology
+                  Editorial Standards &amp; Methodology
                 </Link>{" "}
                 page.
               </p>
@@ -135,8 +135,8 @@ export default function AboutPage() {
               </h2>
               <p className="mt-2 text-sm leading-6 text-gray-400">
                 You never need an account to read guides or use calculators.
-                Creating a free account is only for saving your personal workout,
-                calorie, and hydration logs.
+                Creating a free account is completely optional and is only for
+                saving your personal workout, calorie, and hydration logs.
               </p>
             </article>
 
@@ -145,12 +145,13 @@ export default function AboutPage() {
                 <ShieldCheck className="h-5 w-5" />
               </div>
               <h2 className="text-lg font-bold text-white">
-                Not Medical Advice
+                Not Medical Advice or Clinical Review
               </h2>
               <p className="mt-2 text-sm leading-6 text-gray-400">
                 I am a developer and educator—not a doctor, dietitian, or
-                certified medical professional. Everything on {siteConfig.name}{" "}
-                is for general educational purposes only. Read our{" "}
+                certified medical professional. PulseTrack guides and calculators
+                are <strong className="text-white">not authored or reviewed by licensed physicians, dietitians, or medical professionals</strong>{" "}
+                unless explicitly stated. Read our{" "}
                 <Link
                   href="/disclaimer"
                   className="text-cyan-400 hover:underline"

@@ -2,7 +2,15 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, Calculator, Clock, HelpCircle, Table, User } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  Calculator,
+  Clock,
+  HelpCircle,
+  Table,
+  User,
+} from "lucide-react";
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -47,7 +55,9 @@ export async function generateMetadata({
       publishedTime: article.publishedAt,
       modifiedTime: article.updatedAt,
       authors: [article.author],
-      images: articleImage ? [{ url: articleImage, alt: article.imageAlt || article.title }] : undefined,
+      images: articleImage
+        ? [{ url: articleImage, alt: article.imageAlt || article.title }]
+        : undefined,
     },
     twitter: {
       card: "summary_large_image",
@@ -187,21 +197,25 @@ export default async function GuideDetailPage({ params }: PageProps) {
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-              <span className="inline-flex items-center gap-1.5">
+              <Link
+                href="/about"
+                className="inline-flex items-center gap-1.5 transition hover:text-cyan-300"
+              >
                 <User className="h-4 w-4 text-cyan-400" />
                 {article.author}
-              </span>
+              </Link>
               <span className="inline-flex items-center gap-1.5">
                 <Clock className="h-4 w-4 text-green-400" />
                 {article.readTime}
               </span>
+              <span>Published: {article.publishedAt}</span>
               <span>Updated: {article.updatedAt}</span>
             </div>
           </header>
 
           {/* FEATURED IMAGE */}
           {article.imageUrl && (
-            <div className="relative mb-10 overflow-hidden rounded-3xl border border-blue-500/20 bg-white/5 aspect-video">
+            <div className="relative mb-10 aspect-video overflow-hidden rounded-3xl border border-blue-500/20 bg-white/5">
               <Image
                 src={article.imageUrl}
                 alt={article.imageAlt || article.title}
@@ -251,7 +265,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
                   </h2>
                 </div>
                 <div className="overflow-x-auto rounded-2xl border border-blue-500/20 bg-black/40">
-                  <table className="w-full text-left border-collapse text-sm">
+                  <table className="w-full border-collapse text-left text-sm">
                     <thead>
                       <tr className="border-b border-blue-500/20 bg-white/5">
                         {article.table.headers.map((header, idx) => (
@@ -342,6 +356,10 @@ export default async function GuideDetailPage({ params }: PageProps) {
                 <p className="font-semibold uppercase tracking-wider text-gray-300">
                   Sources &amp; Further Reading
                 </p>
+                <p className="mt-1 text-gray-500">
+                  Sources are general public-health or sports-science references
+                  and do not constitute individualized medical advice.
+                </p>
                 <ul className="mt-2 space-y-1">
                   {article.sources.map((src) => (
                     <li key={src.url}>
@@ -359,24 +377,35 @@ export default async function GuideDetailPage({ params }: PageProps) {
               </div>
             )}
 
-            <div className="rounded-2xl border border-blue-500/20 bg-black/40 p-4 text-xs leading-6 text-gray-400">
-              This guide is for general educational purposes only and is not
-              medical advice. Consult a qualified healthcare professional before
-              changing your exercise or nutrition plan. See our{" "}
-              <Link
-                href="/disclaimer"
-                className="text-cyan-400 hover:underline"
-              >
-                Health &amp; Fitness Disclaimer
-              </Link>{" "}
-              and{" "}
-              <Link
-                href="/methodology"
-                className="text-cyan-400 hover:underline"
-              >
-                Methodology
-              </Link>
-              .
+            {/* AUTHOR & REVIEW STATUS BOX */}
+            <div className="rounded-2xl border border-cyan-500/20 bg-black/30 p-4 text-xs leading-6 text-gray-400 sm:p-5">
+              <p className="font-semibold text-white">
+                Written by {article.author}
+              </p>
+              <p className="mt-1">
+                Independent web developer and educator—not a physician,
+                registered dietitian, or licensed medical professional. This
+                guide is for general educational purposes only and is not
+                medical advice. Read more on our{" "}
+                <Link href="/about" className="text-cyan-400 hover:underline">
+                  About
+                </Link>
+                ,{" "}
+                <Link
+                  href="/methodology"
+                  className="text-cyan-400 hover:underline"
+                >
+                  Editorial Standards
+                </Link>
+                , and{" "}
+                <Link
+                  href="/disclaimer"
+                  className="text-cyan-400 hover:underline"
+                >
+                  Health &amp; Fitness Disclaimer
+                </Link>{" "}
+                pages.
+              </p>
             </div>
           </article>
         </div>
