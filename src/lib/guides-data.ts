@@ -374,6 +374,43 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       },
     ],
   },
+  {
+    slug: "your-keyword-friendly-url-slug",
+    title: "Your Full Display Title",
+    seoTitle: "Short Keyword-Rich Title for Google Search",
+    seoDescription:
+      "Clear 140–155 character summary describing what the reader will learn.",
+    excerpt:
+      "One or two sentence preview shown on the /guides cards and homepage.",
+    category: "Training", // or Fat Loss, Nutrition, Home Workouts, Recovery, Exercise Form
+    readTime: "5 min read",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    author: "Muhammad Yousaf",
+    relatedCalculator: {
+      label: "Open Daily Calorie Calculator",
+      href: "/calculators/calories", // or /bmi, /one-rep-max, /water-intake
+      note: "Short line explaining why this calculator helps with the article.",
+    },
+    sources: [
+      {
+        label: "CDC / health.gov / MedlinePlus — Page Name",
+        url: "https://...",
+      },
+    ],
+    sections: [
+      {
+        heading: "First Subheading",
+        paragraphs: [
+          "Write in your own words with practical examples.",
+        ],
+        bullets: [
+          "Optional bullet point 1",
+          "Optional bullet point 2",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string): GuideArticle | undefined {
