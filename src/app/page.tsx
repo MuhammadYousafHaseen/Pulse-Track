@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Calculator } from "lucide-react";
+import { ArrowRight, BookOpen, Calculator, ShieldCheck } from "lucide-react";
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -8,8 +8,6 @@ import HeroSection from "@/components/layout/HeroSection";
 import FeaturesSection from "@/components/layout/FeaturesSection";
 import DashboardPreviewSection from "@/components/layout/DashboardPreviewSection";
 import FitnessProgramsSection from "@/components/layout/FitnessProgramsSection";
-import StatsSection from "@/components/layout/StatsSection";
-import TestimonialsSection from "@/components/layout/TestimonialsSection";
 import CTASection from "@/components/layout/CTASection";
 import { GUIDE_ARTICLES } from "@/lib/guides-data";
 
@@ -37,9 +35,15 @@ const CALCULATOR_LINKS = [
 ];
 
 export default function HomePage() {
-  const guidesWithImages = GUIDE_ARTICLES.filter((article) => article.imageUrl);
-  const featuredGuides = (
-    guidesWithImages.length > 0 ? guidesWithImages : GUIDE_ARTICLES
+  const sortedGuides = [...GUIDE_ARTICLES].sort((a, b) => {
+    const dateA = new Date(a.updatedAt || a.publishedAt).getTime();
+    const dateB = new Date(b.updatedAt || b.publishedAt).getTime();
+    return dateB - dateA;
+  });
+
+  const guidesWithImages = sortedGuides.filter((article) => article.imageUrl);
+  const latestGuides = (
+    guidesWithImages.length > 0 ? guidesWithImages : sortedGuides
   ).slice(0, 6);
 
   return (
@@ -106,7 +110,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {featuredGuides.map((guide) => (
+            {latestGuides.map((guide) => (
               <Link
                 key={guide.slug}
                 href={`/guides/${guide.slug}`}
@@ -124,7 +128,7 @@ export default function HomePage() {
                   </div>
                 )}
                 <div className="p-5">
-                  <div className="flex items-center gap-2 text-xs text-green-400">
+                  <div className="flex flex-wrap items-center gap-2 text-xs text-green-400">
                     <span>{guide.category}</span>
                     <span className="text-gray-500">•</span>
                     <span className="text-gray-400">{guide.readTime}</span>
@@ -135,15 +139,69 @@ export default function HomePage() {
                   <p className="mt-2 line-clamp-2 text-sm text-gray-400">
                     {guide.excerpt}
                   </p>
+                  <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-3 text-xs text-gray-500">
+                    <span>By {guide.author}</span>
+                    <span>Updated {guide.updatedAt}</span>
+                  </div>
                 </div>
               </Link>
             ))}
           </div>
         </section>
 
+        {/* EDITORIAL CREDIBILITY SECTION */}
+        <section
+          id="editorial-standards"
+          className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8"
+        >
+          <div className="rounded-3xl border border-cyan-500/20 bg-white/5 p-6 sm:p-8">
+            <div className="flex items-start gap-3">
+              <ShieldCheck className="mt-1 h-6 w-6 shrink-0 text-cyan-400" />
+              <div className="space-y-3">
+                <h2 className="text-2xl font-bold text-white">
+                  Editorial Standards &amp; Sources
+                </h2>
+                <p className="max-w-3xl text-sm leading-7 text-gray-300">
+                  PulseTrack guides and calculators are created and maintained by{" "}
+                  <strong className="text-white">Muhammad Yousaf</strong> for
+                  general fitness and nutrition education. Articles reference
+                  established public-health and sports-science organisations
+                  such as the CDC, NHS, WHO, ACSM, MedlinePlus, and health.gov
+                  where applicable.
+                </p>
+                <p className="max-w-3xl text-sm leading-7 text-gray-400">
+                  Content on PulseTrack is for educational purposes only and is
+                  not individual medical, diagnostic, or clinical advice. It is
+                  not authored or reviewed by a licensed physician or registered
+                  dietitian. Consult a qualified healthcare professional before
+                  making significant changes to your exercise routine or diet.
+                </p>
+                <div className="flex flex-wrap gap-4 pt-2 text-sm">
+                  <Link
+                    href="/methodology"
+                    className="font-medium text-cyan-400 hover:underline"
+                  >
+                    Editorial Standards
+                  </Link>
+                  <Link
+                    href="/about"
+                    className="font-medium text-green-400 hover:underline"
+                  >
+                    About PulseTrack
+                  </Link>
+                  <Link
+                    href="/disclaimer"
+                    className="font-medium text-gray-300 hover:underline"
+                  >
+                    Medical Disclaimer
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <FitnessProgramsSection />
-        <StatsSection />
-        <TestimonialsSection />
         <CTASection />
       </main>
 

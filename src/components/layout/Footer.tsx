@@ -14,6 +14,7 @@ import {
   Salad,
   Goal,
   Activity,
+  Calculator,
 } from "lucide-react";
 
 import { Separator } from "@/components/ui/separator";
@@ -21,6 +22,11 @@ import { siteConfig } from "@/lib/site-config";
 
 export default function Footer() {
   const quickLinks = [
+    {
+      label: "Calculators",
+      href: "/calculators",
+      icon: <Calculator className="h-4 w-4" />,
+    },
     {
       label: "Dashboard",
       href: "/dashboard",
@@ -53,7 +59,7 @@ export default function Footer() {
       href: "/guides",
     },
     {
-      label: "Methodology",
+      label: "Editorial Standards",
       href: "/methodology",
     },
     {
@@ -108,9 +114,9 @@ export default function Footer() {
             </div>
 
             <p className="max-w-sm text-sm leading-7 text-gray-400">
-              Your intelligent fitness companion for tracking workouts,
-              nutrition, hydration, body progress, and achieving long-term
-              health goals.
+              Free educational fitness and nutrition guides, evidence-based
+              calculators, and optional tools to track workouts, hydration,
+              calories, and personal goals.
             </p>
 
             <div className="mt-5 flex items-center gap-2 text-green-400">
@@ -217,7 +223,6 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
           </p>
-          
 
           <div className="flex flex-wrap items-center justify-center gap-5">
             <Link

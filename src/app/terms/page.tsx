@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
-  description: `Review the Terms & Conditions governing accounts, fitness logs, user content, and use of ${siteConfig.name}.`,
+  description: `Review the Terms & Conditions governing free guides, calculators, optional accounts, fitness logs, and use of ${siteConfig.name}.`,
   alternates: {
     canonical: "/terms",
   },
@@ -26,12 +26,19 @@ export default function TermsPage() {
       title="Terms & Conditions"
       description={`By accessing or using ${siteConfig.name} (${siteConfig.url}), operated by ${siteConfig.owner}, you agree to these Terms & Conditions.`}
     >
-      <LegalSection title="1. Eligibility & Accounts">
+      <LegalSection title="1. Public Access & Optional Accounts">
         <p>
-          You are responsible for providing accurate registration details and
-          keeping your login credentials confidential. We reserve the right to
-          suspend or block accounts that violate these terms, attempt
-          unauthorized access, or abuse platform resources.
+          All educational fitness guides and health calculators on{" "}
+          {siteConfig.name} are free to access publicly without registration.
+          Creating an account is completely optional and is only required if you
+          choose to save personal workouts, nutrition logs, hydration entries,
+          body weight records, and goals.
+        </p>
+        <p>
+          When creating an account, you are responsible for providing accurate
+          details and keeping your login credentials confidential. We reserve
+          the right to suspend or block accounts that violate these terms,
+          attempt unauthorized access, or abuse platform resources.
         </p>
       </LegalSection>
 

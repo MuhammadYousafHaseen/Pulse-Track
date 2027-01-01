@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Health & Fitness Disclaimer",
-  description: `Important medical, nutrition, calorie-estimation, and exercise disclaimers for ${siteConfig.name}.`,
+  description: `Important medical, nutrition, calculator-estimation, and exercise disclaimers for ${siteConfig.name}.`,
   alternates: {
     canonical: "/disclaimer",
   },
@@ -24,25 +24,35 @@ export default function DisclaimerPage() {
     <LegalPageLayout
       eyebrow="Important Notice"
       title="Health & Fitness Disclaimer"
-      description={`Information, calculators, and progress summaries on ${siteConfig.name} are provided for general educational and self-tracking purposes only.`}
+      description={`Information, guides, calculators, and progress summaries on ${siteConfig.name} are provided for general educational and self-tracking purposes only.`}
     >
-      <LegalSection title="1. Not Medical Advice">
+      <LegalSection title="1. Not Medical Advice or Professional Review">
         <p>
           {siteConfig.name}, operated by{" "}
           <strong className="text-white">{siteConfig.owner}</strong> in{" "}
           {siteConfig.address.country}, does not provide medical, clinical,
-          diagnostic, or licensed dietetic advice. Always consult a qualified
-          physician or healthcare professional before starting a new exercise
-          program, changing your diet, or acting on weight or health metrics.
+          diagnostic, or licensed dietetic advice.
+        </p>
+        <p>
+          PulseTrack guides and calculators are{" "}
+          <strong className="text-white">
+            not authored or reviewed by physicians, registered dietitians, or
+            other licensed medical professionals
+          </strong>{" "}
+          unless explicitly stated. Always consult a qualified healthcare
+          professional before starting a new exercise program, changing your
+          diet, or acting on weight or health metrics.
         </p>
       </LegalSection>
 
-      <LegalSection title="2. Estimates & Automated Feedback">
+      <LegalSection title="2. Calculator Estimates & Formula Limitations">
         <p>
           Calories burned, macro breakdowns, hydration targets, BMI readings,
-          streaks, and automated reviews are mathematical estimates based on
-          user-entered inputs and general formulas. Individual metabolism,
-          injury history, medications, and recovery needs vary widely.
+          one-rep max estimates, streaks, and automated reviews are mathematical
+          estimates based on user-entered inputs and general population
+          formulas. Individual metabolism, body composition, injury history,
+          medications, and recovery needs vary widely. Never rely on calculator
+          outputs as a medical diagnosis or exact prescription.
         </p>
       </LegalSection>
 
@@ -63,6 +73,10 @@ export default function DisclaimerPage() {
           ,{" "}
           <Link href="/terms" className="text-cyan-400 hover:underline">
             Terms &amp; Conditions
+          </Link>
+          ,{" "}
+          <Link href="/methodology" className="text-cyan-400 hover:underline">
+            Editorial Standards
           </Link>
           , and{" "}
           <Link href="/contact" className="text-cyan-400 hover:underline">
