@@ -2,12 +2,16 @@
 
 import { useState } from "react";
 
+type WeightUnit = "kg" | "lb";
+
 type OneRmResult = {
   oneRm: number;
+  unit: WeightUnit;
   percentages: Array<{ pct: number; weight: number }>;
 };
 
 export default function OneRepMaxCalculator() {
+  const [unit, setUnit] = useState<WeightUnit>("kg");
   const [weight, setWeight] = useState("60");
   const [reps, setReps] = useState("8");
   const [result, setResult] = useState<OneRmResult | null>(null);
@@ -19,10 +23,18 @@ export default function OneRepMaxCalculator() {
 
     const w = Number(weight);
     const r = Number(reps);
+    const maxWeight = unit === "kg" ? 500 : 1100;
 
-    if (!w || !r || w <= 0 || w > 500 || r < 1 || r > 20) {
+    if (
+      !Number.isFinite(w) ||
+      !Number.isFinite(r) ||
+      w <= 0 ||
+      w > maxWeight ||
+      r < 1 ||
+      r > 20
+    ) {
       setResult(null);
-      setError("Enter valid values (weight: 1–500 kg, reps: 1–20).");
+      setError(`Enter valid values (weight: 1–${maxWeight} ${unit}, reps: 1–20).`);
       return;
     }
 
@@ -32,6 +44,7 @@ export default function OneRepMaxCalculator() {
 
     setResult({
       oneRm: Number(oneRm.toFixed(1)),
+      unit,
       percentages: pctList.map((pct) => ({
         pct,
         weight: Number(((oneRm * pct) / 100).toFixed(1)),
@@ -41,10 +54,46 @@ export default function OneRepMaxCalculator() {
 
   return (
     <div className="rounded-3xl border border-blue-500/20 bg-white/5 p-6 backdrop-blur-xl sm:p-8">
+      {/* Unit Toggle */}
+      <div className="mb-6 inline-flex rounded-xl border border-blue-500/20 bg-black/40 p-1">
+        <button
+          type="button"
+          onClick={() => {
+            setUnit("kg");
+            setWeight("60");
+            setResult(null);
+            setError("");
+          }}
+          className={`rounded-lg px-4 py-2 text-xs font-semibold transition ${
+            unit === "kg"
+              ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
+              : "text-gray-400 hover:text-white"
+          }`}
+        >
+          Kilograms (kg)
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            setUnit("lb");
+            setWeight("135");
+            setResult(null);
+            setError("");
+          }}
+          className={`rounded-lg px-4 py-2 text-xs font-semibold transition ${
+            unit === "lb"
+              ? "bg-linear-to-r from-blue-600 to-green-500 text-white"
+              : "text-gray-400 hover:text-white"
+          }`}
+        >
+          Pounds (lb)
+        </button>
+      </div>
+
       <form onSubmit={handleCalculate} className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="orm-weight" className="mb-2 block text-sm font-medium text-gray-300">
-            Weight Lifted (kg)
+            Weight Lifted ({unit})
           </label>
           <input
             id="orm-weight"
@@ -92,7 +141,8 @@ export default function OneRepMaxCalculator() {
               Estimated One-Rep Max (1RM)
             </p>
             <p className="mt-1 text-4xl font-extrabold text-white">
-              {result.oneRm} <span className="text-lg font-medium text-green-400">kg</span>
+              {result.oneRm}{" "}
+              <span className="text-lg font-medium text-green-400">{result.unit}</span>
             </p>
           </div>
 
@@ -103,7 +153,9 @@ export default function OneRepMaxCalculator() {
                 className="rounded-xl border border-blue-500/20 bg-black/30 p-3 text-center"
               >
                 <p className="text-xs text-cyan-400">{row.pct}% of 1RM</p>
-                <p className="mt-1 text-lg font-bold text-white">{row.weight} kg</p>
+                <p className="mt-1 text-lg font-bold text-white">
+                  {row.weight} {result.unit}
+                </p>
               </div>
             ))}
           </div>

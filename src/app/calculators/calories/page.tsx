@@ -9,7 +9,7 @@ import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Daily Calorie Calculator (TDEE & BMR)",
-  description: `Free online daily calorie and TDEE calculator using the Mifflin-St Jeor equation on ${siteConfig.name}.`,
+  description: `Free online daily calorie and TDEE calculator using the Mifflin-St Jeor equation in metric or imperial units on ${siteConfig.name}.`,
   alternates: {
     canonical: "/calculators/calories",
   },
@@ -25,6 +25,8 @@ export default function CalorieCalculatorPage() {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: `${siteConfig.name} Daily Calorie Calculator`,
+    description:
+      "Free online daily calorie (TDEE) and BMR calculator using the Mifflin-St Jeor equation with metric and imperial unit options.",
     applicationCategory: "HealthApplication",
     operatingSystem: "Any",
     url: `${siteConfig.url}/calculators/calories`,
@@ -33,6 +35,31 @@ export default function CalorieCalculatorPage() {
       price: "0",
       priceCurrency: "USD",
     },
+  };
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: siteConfig.url,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Calculators",
+        item: `${siteConfig.url}/calculators`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Daily Calorie Calculator",
+        item: `${siteConfig.url}/calculators/calories`,
+      },
+    ],
   };
 
   return (
@@ -45,6 +72,10 @@ export default function CalorieCalculatorPage() {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
         />
 
         <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
@@ -69,19 +100,47 @@ export default function CalorieCalculatorPage() {
           <CalorieCalculator />
 
           <section className="mt-10 space-y-4 rounded-3xl border border-blue-500/20 bg-white/5 p-6 text-sm leading-7 text-gray-300 sm:p-8">
-            <h2 className="text-xl font-bold text-white">How to Use This Estimate</h2>
+            <h2 className="text-xl font-bold text-white">Formula, Example &amp; Limits</h2>
+            <p>
+              <strong className="text-white">Mifflin-St Jeor BMR equation:</strong>
+              <br />
+              Male: (10 × weight in kg) + (6.25 × height in cm) − (5 × age) + 5
+              <br />
+              Female: (10 × weight in kg) + (6.25 × height in cm) − (5 × age) − 161
+              <br />
+              Maintenance (TDEE) = BMR × activity multiplier (1.2 to 1.9).
+            </p>
+            <div className="rounded-2xl border border-blue-500/15 bg-black/30 p-4">
+              <p className="font-semibold text-cyan-400">Worked Example</p>
+              <p className="mt-1 text-gray-300">
+                A 25-year-old male weighing <strong>70 kg (154 lb)</strong> at{" "}
+                <strong>175 cm (5 ft 9 in)</strong>, moderately active (1.55):
+                BMR ≈ <strong>1,674 kcal</strong>; Maintenance ≈{" "}
+                <strong>2,594 kcal</strong>; Moderate deficit (~400 kcal) ≈{" "}
+                <strong>2,194 kcal/day</strong>.
+              </p>
+            </div>
             <p>
               Treat these numbers as a starting point, not an exact prescription.
-              Track your daily intake alongside a 2-week average of your body
-              weight and adjust gradually by 100–200 kcal if needed.
+              Individual metabolism, body composition, medications, and medical
+              conditions affect actual needs. Track your daily intake alongside a
+              2-week average of your body weight and adjust gradually by 100–200
+              kcal if needed.
             </p>
             <p>
-              Read our guide on{" "}
+              Read our guides on{" "}
               <Link
                 href="/guides/calorie-logging-basics-without-obsessing"
                 className="text-cyan-400 hover:underline"
               >
                 Calorie &amp; Macro Logging Basics
+              </Link>{" "}
+              and{" "}
+              <Link
+                href="/guides/what-is-a-calorie-deficit-explained"
+                className="text-cyan-400 hover:underline"
+              >
+                What Is a Calorie Deficit?
               </Link>{" "}
               and review our{" "}
               <Link href="/disclaimer" className="text-cyan-400 hover:underline">

@@ -9,13 +9,13 @@ import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "BMI Calculator (Body Mass Index)",
-  description: `Free online BMI calculator on ${siteConfig.name}. Check your Body Mass Index in kg and cm with formula details and limitations.`,
+  description: `Free online BMI calculator on ${siteConfig.name}. Check your Body Mass Index in metric (kg/cm) or imperial (lb/ft-in) units with formula details, example, and limitations.`,
   alternates: {
     canonical: "/calculators/bmi",
   },
   openGraph: {
     title: `BMI Calculator | ${siteConfig.name}`,
-    description: `Calculate your Body Mass Index (BMI) and learn what it means.`,
+    description: `Calculate your Body Mass Index (BMI) in metric or imperial units and learn what it means.`,
     url: `${siteConfig.url}/calculators/bmi`,
   },
 };
@@ -25,6 +25,8 @@ export default function BmiCalculatorPage() {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: `${siteConfig.name} BMI Calculator`,
+    description:
+      "Free online Body Mass Index (BMI) calculator supporting metric (kg/cm) and imperial (lb/ft-in) units.",
     applicationCategory: "HealthApplication",
     operatingSystem: "Any",
     url: `${siteConfig.url}/calculators/bmi`,
@@ -33,6 +35,31 @@ export default function BmiCalculatorPage() {
       price: "0",
       priceCurrency: "USD",
     },
+  };
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: siteConfig.url,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Calculators",
+        item: `${siteConfig.url}/calculators`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "BMI Calculator",
+        item: `${siteConfig.url}/calculators/bmi`,
+      },
+    ],
   };
 
   return (
@@ -45,6 +72,10 @@ export default function BmiCalculatorPage() {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
         />
 
         <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
@@ -61,33 +92,55 @@ export default function BmiCalculatorPage() {
               BMI Calculator
             </h1>
             <p className="mt-3 text-base leading-7 text-gray-400">
-              Calculate your Body Mass Index (BMI) using metric units (kilograms
-              and centimeters).
+              Calculate your Body Mass Index (BMI) using metric (kg, cm) or
+              imperial (lb, ft/in) units.
             </p>
           </header>
 
           <BmiCalculator />
 
           <section className="mt-10 space-y-4 rounded-3xl border border-blue-500/20 bg-white/5 p-6 text-sm leading-7 text-gray-300 sm:p-8">
-            <h2 className="text-xl font-bold text-white">Formula &amp; Limits</h2>
+            <h2 className="text-xl font-bold text-white">Formula, Example &amp; Limits</h2>
             <p>
-              BMI is calculated as{" "}
-              <strong className="text-white">weight (kg) ÷ [height (m)]²</strong>.
-              It is a simple screening tool for adults, not a direct measure of
+              <strong className="text-white">Metric formula:</strong> weight (kg) ÷
+              [height (m)]².
+              <br />
+              <strong className="text-white">Imperial formula:</strong> [weight (lb) ÷
+              (height in inches)²] × 703.
+            </p>
+            <div className="rounded-2xl border border-blue-500/15 bg-black/30 p-4">
+              <p className="font-semibold text-cyan-400">Worked Example</p>
+              <p className="mt-1 text-gray-300">
+                An adult weighing <strong>70 kg</strong> at <strong>175 cm</strong> (1.75 m):
+                70 ÷ (1.75 × 1.75) = <strong>22.9</strong> (Normal weight).
+                <br />
+                Imperial equivalent (<strong>154 lb</strong>, <strong>5 ft 9 in</strong> = 69 in):
+                (154 ÷ 69²) × 703 ≈ <strong>22.7</strong>.
+              </p>
+            </div>
+            <p>
+              BMI is a simple screening tool for adults, not a direct measure of
               body fat, muscle mass, or overall health. Athletes and muscular
-              individuals often score higher despite low body fat.
+              individuals often score higher despite low body fat, and
+              interpretation may differ by age, sex, and ethnic background.
             </p>
             <p>
-              Read our{" "}
+              Read our guide:{" "}
+              <Link
+                href="/guides/bmi-explained-and-its-limits"
+                className="text-cyan-400 hover:underline"
+              >
+                BMI Explained and Its Limits
+              </Link>
+              , plus our{" "}
               <Link href="/methodology" className="text-cyan-400 hover:underline">
-                Methodology
+                Editorial Standards &amp; Methodology
               </Link>{" "}
               and{" "}
               <Link href="/disclaimer" className="text-cyan-400 hover:underline">
                 Health &amp; Fitness Disclaimer
-              </Link>{" "}
-              for more context. This tool is for educational purposes only and is
-              not medical advice.
+              </Link>
+              . This tool is for educational purposes only and is not medical advice.
             </p>
           </section>
         </div>
