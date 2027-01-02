@@ -57,7 +57,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/guides/3-day-dumbbell-workout-plan.jpg",
+    imageUrl: "/images/guides/3-day-dumbbell-workout-plan-at-home.jpg",
     imageAlt:
       "Four-panel 3-Day Dumbbell Workout Plan dashboard showing a weekly schedule, muscle-group coverage map, sample workout log table, and illustrative progression chart",
     relatedCalculator: {
@@ -727,7 +727,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/guides/calories-in-homemade-curries.jpg",
+    imageUrl: "/images/guides/how-to-estimate-calories-in-homemade-curries.jpg",
     imageAlt:
       "Flat-lay photograph of a five-step homemade curry calorie calculation guide on a neutral countertop alongside a digital kitchen scale, measuring spoon, and small bowls of lentils, tomatoes, and vegetable curry",
     relatedCalculator: {
@@ -1052,7 +1052,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/guides/20-minute-workouts-teachers-office-workers.jpg",
+    imageUrl: "/images/guides/20-minute-workouts-for-teachers-and-office-workers.jpg",
     imageAlt:
       "Flat-lay photograph of a four-panel 20-minute workout planner for busy professionals on a wooden table beside a charcoal exercise mat, dumbbells, timer, and water bottle",
     relatedCalculator: {
@@ -1435,7 +1435,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/vegetarian-high-protein-foods.jpg",
+    imageUrl: "/images/guides/vegetarian-high-protein-foods-and-cost-per-gram.jpg",
     imageAlt: "Flat-lay photograph of a vegetarian protein comparison guide on a neutral countertop alongside tofu, tempeh, cooked lentils, chickpeas, edamame, Greek yoghurt, eggs, beans, almonds, and pumpkin seeds",
     sources: [
       {
@@ -1678,7 +1678,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/how-to-break-through-a-workout-plateau.jpg",
+    imageUrl: "/images/guides/how-to-break-through-a-workout-plateau.jpg",
     imageAlt: "Flat-lay photograph of a printed guide titled Why Your Workout Progress Has Stalled highlighting five key factors and an illustrative training log beside matte black dumbbells, a workout notebook, water bottle, and folded towel",
     sources: [
       {
@@ -1951,7 +1951,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/beginner-cardio-routine-walking-cycling-low-impact.jpg",
+    imageUrl: "/images/guides/beginner-cardio-routine-walking-cycling-low-impact.jpg",
     imageAlt: "Flat-lay photograph of a printed guide titled Your First Four Weeks of Cardio showing outdoor walking, stationary cycling, low-impact marching, a four-week timeline, and the talk test beside walking sneakers, a water bottle, towel, and notebook",
     sources: [
       {
@@ -2235,7 +2235,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/zone-2-cardio-explained.jpg",
+    imageUrl: "/images/guides/zone-2-cardio-explained-how-to-find-your-training-pace.jpg",
     imageAlt: "Editorial infographic titled Zone 2 Cardio: Find Your Steady Pace showing brisk walking, steady cycling, swimming, the talk test, and a 30-minute session timeline",
     sources: [
       {
@@ -2509,7 +2509,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/couch-to-5k-beginner-running-plan.jpg",
+    imageUrl: "/images/guides/couch-to-5k-beginner-9-week-running-plan.jpg",
     imageAlt: "Editorial infographic titled Couch to 5K: Your 9-Week Running Journey showing a beginner nine-step timeline progressing from short run-walk intervals to a 30-minute run",
     sources: [
       {
@@ -2792,7 +2792,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/strength-training-after-40.jpg",
+    imageUrl: "/images/guides/strength-training-after-40.jpg",
     imageAlt: "Editorial infographic titled Strength Training After 40 showing an adult performing a controlled dumbbell exercise alongside panels for weekly routine, key movements, progression, and recovery",
     sources: [
       {
@@ -3076,7 +3076,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/creatine-for-beginners-guide.jpg",
+    imageUrl: "/images/guides/creatine-for-beginners-benefits-dosage-and-safety.jpg",
     imageAlt: "Editorial infographic titled Creatine for Beginners explaining muscle energy support, 3 to 5 grams daily dosing, creatine monohydrate, realistic expectations, and safety reminders beside a scoop, glass of water, and dumbbell",
     sources: [
       {
@@ -3335,7 +3335,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/how-much-protein-do-you-need-per-day.jpg",
+    imageUrl: "/images/guides/how-much-protein-do-you-need-per-day.jpg",
     imageAlt: "Editorial infographic titled How Much Protein Do You Need showing an illustrative 70 kg calculation, adult and active protein ranges, animal and plant food sources, and dividing protein across daily meals",
     sources: [
       {
@@ -3623,7 +3623,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/high-protein-breakfast-ideas.jpg",
+    imageUrl: "/images/guides/high-protein-breakfast-ideas.jpg",
     imageAlt: "Editorial infographic titled 10 High-Protein Breakfast Ideas arranged in a two-column grid with Greek yoghurt, eggs on toast, overnight oats, cottage cheese, tofu scramble, smoked salmon, smoothie, burrito, porridge, and egg toast",
     sources: [
       {
@@ -3962,7 +3962,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/walking-for-weight-loss.jpg",
+    imageUrl: "/images/guides/walking-for-weight-loss.jpg",
     imageAlt: "Editorial infographic titled Walking for Weight Loss showing a four-week progression, talk test guidance, gradual step targets, balanced habits, and progress tracking beside a park-path illustration",
     sources: [
       {
@@ -4302,7 +4302,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/calorie-deficit-explained.jpg",
+    imageUrl: "/images/guides/calorie-deficit-explained.jpg",
     imageAlt: "Editorial infographic titled Understanding a Sustainable Calorie Deficit explaining energy balance, balanced meals, everyday movement, a four-week habit timeline, and realistic progress trends",
     sources: [
       {
@@ -4542,7 +4542,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/understanding-tdee-daily-calorie-needs.jpg",
+    imageUrl: "/images/guides/understanding-tdee-daily-calorie-needs.jpg",
     imageAlt: "Editorial infographic titled TDEE: Understanding Your Daily Calorie Needs showing energy components, BMR vs TDEE comparison, a worked example, and fitness goals",
     sources: [
       {
@@ -4806,7 +4806,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/body-recomposition-build-muscle-lose-fat.jpg",
+    imageUrl: "/images/guides/body-recomposition-build-muscle-lose-fat.jpg",
     imageAlt: "Editorial infographic titled Body Recomposition: Build Muscle and Lose Fat explaining the three foundations, key movement patterns, weekly schedule, and progress tracking methods",
     sources: [
       {
@@ -5070,7 +5070,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/progressive-resistance-training-workout-routine.jpg",
+    imageUrl: "/images/guides/progressive-resistance-training-workout-routine.jpg",
     imageAlt: "Editorial infographic titled Build a Stronger Resistance Training Routine showing the five movement patterns, weekly schedules, training structure, equipment options, and a simple progress log",
     sources: [
       {
@@ -5356,7 +5356,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     publishedAt: "2027-01-02",
     updatedAt: "2027-01-02",
     author: "Muhammad Yousaf",
-    imageUrl: "/images/mobility-training-for-beginners.jpg",
+    imageUrl: "/images/guides/mobility-training-for-beginners.jpg",
     imageAlt: "Editorial infographic titled 10 Beginner Mobility Exercises for Better Movement covering neck, shoulders, spine, hips, ankles, a 10 to 15 minute routine, and safety guidance",
     sources: [
       {
@@ -5647,7 +5647,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   publishedAt: "2027-01-02",
   updatedAt: "2027-01-02",
   author: "Muhammad Yousaf",
-  imageUrl: "/images/apartment-friendly-no-jumping-workouts.jpg",
+  imageUrl: "/images/guides/apartment-friendly-no-jumping-workouts.jpg",
   imageAlt:
     "Person performing a controlled low-impact bodyweight workout on an exercise mat in a modern apartment",
 
@@ -5907,7 +5907,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   publishedAt: "2027-01-02",
   updatedAt: "2027-01-02",
   author: "Muhammad Yousaf",
-  imageUrl: "/images/how-to-improve-your-push-up.jpg",
+  imageUrl: "/images/guides/how-to-improve-your-push-up.jpg",
   imageAlt:
     "Demonstration of wall, incline, knee and full push-up progressions with correct body alignment",
 
@@ -6229,7 +6229,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   publishedAt: "2027-01-02",
   updatedAt: "2027-01-02",
   author: "Muhammad Yousaf",
-  imageUrl: "/images/how-to-choose-the-right-dumbbell-weight.jpg",
+  imageUrl: "/images/guides/how-to-choose-the-right-dumbbell-weight.jpg",
   imageAlt:
     "Beginner selecting appropriate dumbbell weights for different strength-training exercises",
 
@@ -6552,7 +6552,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   publishedAt: "2027-01-02",
   updatedAt: "2027-01-02",
   author: "Muhammad Yousaf",
-  imageUrl: "/images/how-to-build-a-balanced-full-body-workout-at-home.jpg",
+  imageUrl: "/images/guides/how-to-build-a-balanced-full-body-workout-at-home.jpg",
   imageAlt:
     "Person demonstrating a balanced home strength workout with squats, dumbbell rows, push-ups and core exercises",
 
@@ -6894,7 +6894,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   publishedAt: "2027-01-02",
   updatedAt: "2027-01-02",
   author: "Muhammad Yousaf",
-  imageUrl: "/images/dumbbell-exercises-for-every-major-muscle-group.jpg",
+  imageUrl: "/images/guides/dumbbell-exercises-for-every-major-muscle-group.jpg",
   imageAlt: "Adult demonstrating beginner dumbbell exercises for the legs, chest, back, shoulders and arms in a home workout space.",
   sources: [
     {
@@ -7161,7 +7161,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   publishedAt: "2027-01-02",
   updatedAt: "2027-01-02",
   author: "Muhammad Yousaf",
-  imageUrl: "/images/dumbbell-workout-plan-for-beginners-4-week-schedule.jpg",
+  imageUrl: "/images/guides/dumbbell-workout-plan-for-beginners-4-week-schedule.jpg",
   imageAlt: "Beginner performing dumbbell strength exercises in a bright home workout space.",
   sources: [
     {
@@ -7453,7 +7453,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   publishedAt: "2027-01-02",
   updatedAt: "2027-01-02",
   author: "Muhammad Yousaf",
-  imageUrl: "/images/how-to-warm-up-before-strength-training.jpg",
+  imageUrl: "/images/guides/how-to-warm-up-before-strength-training.jpg",
   imageAlt: "Adult performing controlled warm-up movements before a dumbbell strength-training workout at home.",
   sources: [
     {
