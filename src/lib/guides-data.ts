@@ -7149,7 +7149,567 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       answer: "Stop the movement rather than forcing yourself through pain. Check your technique, reduce the load or try a more comfortable variation. Persistent or significant pain should be assessed by an appropriate healthcare professional."
     }
   ]
+},
+{
+  slug: "dumbbell-workout-plan-for-beginners-4-week-schedule",
+  title: "Dumbbell Workout Plan for Beginners: A 4-Week Progressive Training Schedule",
+  seoTitle: "4-Week Beginner Dumbbell Workout Plan at Home",
+  seoDescription: "Follow this beginner-friendly 4-week dumbbell workout plan with full-body exercises, weekly progression, recovery guidance and practical training schedules.",
+  excerpt: "Start strength training with a manageable four-week dumbbell programme. This beginner plan combines full-body exercises, gradual progression and recovery days to help you build consistency and improve your technique.",
+  category: "Strength Training",
+  readTime: "11 min read",
+  publishedAt: "2027-01-02",
+  updatedAt: "2027-01-02",
+  author: "Muhammad Yousaf",
+  imageUrl: "/images/dumbbell-workout-plan-for-beginners-4-week-schedule.jpg",
+  imageAlt: "Beginner performing dumbbell strength exercises in a bright home workout space.",
+  sources: [
+    {
+      label: "NHS – How to improve your strength and flexibility",
+      url: "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/"
+    },
+    {
+      label: "American College of Sports Medicine – 2026 Resistance Training Guidelines",
+      url: "https://acsm.org/resistance-training-guidelines-update-2026/"
+    },
+    {
+      label: "American Heart Association – Strength and Resistance Training Exercise",
+      url: "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/strength-and-resistance-training-exercise/"
+    },
+    {
+      label: "Mayo Clinic – Strength Training: Get Stronger, Leaner, Healthier",
+      url: "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/strength-training/art-20046670"
+    },
+    {
+      label: "American Heart Association – Resistance Exercise Training in Individuals With and Without Cardiovascular Disease",
+      url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11209834/"
+    }
+  ],
+  sections: [
+    {
+      heading: "Why Follow a Four-Week Dumbbell Workout Plan?",
+      paragraphs: [
+        "Starting strength training can feel confusing when you are unfamiliar with exercises, equipment and workout schedules. A structured programme removes much of that uncertainty by giving you a manageable routine to follow and a clear way to progress.",
+        "Dumbbells are particularly useful for beginners because they are versatile, relatively easy to store and suitable for training at home. With a small selection of exercises, you can work your legs, glutes, chest, back, shoulders, arms and core.",
+        "This four-week plan focuses on learning correct movement patterns, developing consistency and gradually increasing your training challenge. It is designed for generally healthy adults who are new to resistance training or returning after a long break.",
+        "The American College of Sports Medicine's 2026 resistance-training guidance emphasises consistency, individualisation and training all major muscle groups regularly rather than relying on complicated programmes [1]."
+      ]
+    },
+    {
+      heading: "How the Four-Week Programme Works",
+      paragraphs: [
+        "You will complete two full-body dumbbell sessions each week, with at least one recovery day between them. Each session includes movements for the lower body, upper-body pushing, upper-body pulling and core stability.",
+        "The same basic exercises appear throughout the programme. Repeating them gives you an opportunity to practise technique and gradually improve without having to learn a completely different routine every week.",
+        "The main progression comes from gradually increasing repetitions and, when appropriate, resistance or sets. You should not increase every training variable at once. Good technique and adequate recovery remain more important than lifting heavier weights quickly."
+      ],
+      table: {
+        caption: "Four-week training overview",
+        headers: ["Week", "Main focus", "Weekly sessions", "Training approach"],
+        rows: [
+          ["Week 1", "Learning technique", "2", "Light resistance and controlled movements"],
+          ["Week 2", "Building consistency", "2", "Gradually increase repetitions"],
+          ["Week 3", "Developing strength", "2", "Add a set to selected exercises if recovery is good"],
+          ["Week 4", "Consolidating progress", "2", "Improve control and consider a small weight increase"]
+        ]
+      }
+    },
+    {
+      heading: "Equipment You Will Need",
+      paragraphs: [
+        "You do not need an elaborate home gym to follow this plan. A pair of manageable dumbbells is sufficient for most exercises, although adjustable dumbbells or several weight options can make progression easier.",
+        "You will also need a stable chair or exercise bench for support during certain movements, a clear floor area and comfortable clothing. A non-slip exercise mat is optional for floor-based exercises.",
+        "Choose weights individually for each movement. Your legs may comfortably handle more resistance than your shoulders or arms, so do not assume that one dumbbell weight will suit every exercise."
+      ],
+      bullets: [
+        "One pair of light or moderate dumbbells.",
+        "A stable chair or bench for supported exercises.",
+        "A clear, non-slip workout area.",
+        "Water and a towel.",
+        "An exercise mat if you prefer extra cushioning for floor exercises."
+      ]
+    },
+    {
+      heading: "Your Full-Body Dumbbell Workout",
+      paragraphs: [
+        "Use the following routine for both weekly strength sessions. Begin with a comfortable resistance that allows you to complete the movements without swinging, twisting or losing control.",
+        "Perform the exercises in the order shown. Rest for approximately 60–120 seconds between sets, or longer when necessary to regain comfortable breathing and maintain good technique. For one-sided exercises, complete both sides before resting."
+      ],
+      table: {
+        caption: "Beginner full-body dumbbell workout",
+        headers: ["Exercise", "Main muscles", "Starting repetitions"],
+        rows: [
+          ["Goblet squat", "Quadriceps and glutes", "8–12"],
+          ["Dumbbell Romanian deadlift", "Hamstrings and glutes", "8–12"],
+          ["Dumbbell floor press", "Chest and triceps", "8–12"],
+          ["One-arm dumbbell row", "Back and biceps", "8–12 per side"],
+          ["Dumbbell shoulder press", "Shoulders and triceps", "8–10"],
+          ["Suitcase carry", "Core and grip", "20–30 seconds per side"]
+        ]
+      },
+      bullets: [
+        "Start with one or two sets per exercise during your first week.",
+        "Use a controlled lifting and lowering pace.",
+        "Keep your abdomen gently braced during standing movements.",
+        "Stop a set when you can no longer maintain good technique."
+      ]
+    },
+    {
+      heading: "Week 1: Learn the Movements",
+      paragraphs: [
+        "Your first week is about becoming comfortable with the exercises rather than testing your maximum strength. Perform two sessions on non-consecutive days, such as Monday and Thursday.",
+        "Begin with one set of each exercise if you are completely new to resistance training. If the movements feel comfortable and you recover well, you can perform two sets. Choose light dumbbells and concentrate on stable posture, controlled movement and comfortable ranges of motion.",
+        "You may find that some exercises feel easier than others. That is normal. Adjust the resistance separately for each movement instead of forcing yourself to use the same weight throughout the workout."
+      ],
+      bullets: [
+        "Sessions: 2.",
+        "Sets: 1–2 per exercise.",
+        "Repetitions: Around 8 per exercise, where comfortable.",
+        "Main goal: Learn technique and establish a routine.",
+        "Recovery: Leave at least one day between sessions."
+      ]
+    },
+    {
+      heading: "Week 2: Build Consistency",
+      paragraphs: [
+        "In the second week, repeat the same exercises and aim to make each repetition smoother and more controlled. If you completed one set during the first week, consider performing two sets this week when your recovery allows.",
+        "Gradually work towards 10 repetitions per exercise. You do not need to reach the same number for every movement. For example, you might complete 10 goblet squats but only 8 shoulder presses because your shoulders require a lighter starting load.",
+        "Pay attention to how you feel after each session. Mild muscle tiredness can be normal when starting a new programme, but sharp pain, worsening joint discomfort or unusual symptoms should not be ignored."
+      ],
+      bullets: [
+        "Sessions: 2.",
+        "Sets: Usually 2 per exercise.",
+        "Repetitions: Approximately 8–10.",
+        "Main goal: Improve consistency and movement control.",
+        "Recovery: Maintain non-consecutive training days."
+      ]
+    },
+    {
+      heading: "Week 3: Gradually Increase the Training Challenge",
+      paragraphs: [
+        "By the third week, you should have had several opportunities to practise the main exercises. If your technique is consistent and you are recovering comfortably, you can increase the challenge slightly.",
+        "Aim for 10–12 repetitions on suitable exercises. You may also add a third set to one or two movements, such as the goblet squat or dumbbell row, if two sets no longer feel sufficiently challenging and you have no recovery problems.",
+        "There is no need to add a third set to every exercise. Increasing total training volume too quickly can make a beginner programme unnecessarily tiring. Make small adjustments and observe how your body responds.",
+        "The American Heart Association's resistance-training guidance describes gradual increases in resistance, sets or training frequency as ways to progress over time [2]."
+      ],
+      bullets: [
+        "Sessions: 2.",
+        "Sets: 2 for most exercises; optionally 3 for selected exercises.",
+        "Repetitions: Around 10–12 where appropriate.",
+        "Main goal: Gradually increase training volume without sacrificing technique.",
+        "Recovery: Maintain adequate sleep and rest between sessions."
+      ]
+    },
+    {
+      heading: "Week 4: Consolidate Your Progress",
+      paragraphs: [
+        "The fourth week is an opportunity to assess your progress and establish a sustainable routine for the future. Repeat your two weekly sessions and aim to complete your planned repetitions with consistent technique.",
+        "If you can comfortably complete the upper end of your repetition range in every set, you may consider a small increase in dumbbell weight for the next training block. The increase should be small enough that you can still perform the exercise safely.",
+        "If a heavier weight causes you to swing, shorten your range of motion or lose control, return to your previous load. You can continue progressing by improving your movement quality or adding repetitions instead.",
+        "Do not treat the end of week four as a deadline for achieving a particular physical result. Improvements in strength, coordination and exercise confidence develop at different rates."
+      ],
+      bullets: [
+        "Sessions: 2.",
+        "Sets: 2–3 depending on the exercise and recovery.",
+        "Repetitions: Work towards 10–12 with good form.",
+        "Main goal: Review progress and identify suitable next steps.",
+        "Recovery: Keep training sustainable rather than adding unnecessary sessions."
+      ]
+    },
+    {
+      heading: "Weekly Training Schedule and Recovery Days",
+      paragraphs: [
+        "A simple weekly schedule makes it easier to follow the programme. The example below uses Monday and Thursday for dumbbell training, leaving recovery time between sessions.",
+        "On other days, you can include walking, cycling, gentle mobility work or normal daily activity. These activities should complement your strength training rather than leave you too tired to complete your next session."
+      ],
+      table: {
+        caption: "Example weekly schedule",
+        headers: ["Day", "Activity"],
+        rows: [
+          ["Monday", "Full-body dumbbell workout"],
+          ["Tuesday", "Walking or gentle activity"],
+          ["Wednesday", "Rest or light mobility"],
+          ["Thursday", "Full-body dumbbell workout"],
+          ["Friday", "Walking or optional easy cycling"],
+          ["Saturday", "Rest or enjoyable recreational activity"],
+          ["Sunday", "Rest and prepare for the next week"]
+        ]
+      },
+      bullets: [
+        "Keep at least one recovery day between the two strength sessions.",
+        "Reduce additional activity if you feel unusually fatigued.",
+        "Prioritise regular sleep and balanced meals.",
+        "Take an extra rest day if you have not recovered sufficiently."
+      ]
+    },
+    {
+      heading: "How to Choose the Right Dumbbell Weight",
+      paragraphs: [
+        "The right dumbbell weight is one that challenges your muscles while allowing you to complete the planned repetitions with control. You should feel that the final few repetitions require effort, but you should not need to swing your body or change your posture to finish them.",
+        "For example, a beginner might use one weight for goblet squats, a lighter pair for shoulder presses and an even lighter load for lateral raises if those are included in a future routine.",
+        "If you cannot complete the minimum planned repetitions with good form, reduce the weight. If you can complete all your repetitions comfortably and feel ready for more, gradually increase repetitions before considering a small load increase.",
+        "Mayo Clinic also recommends increasing resistance gradually when an exercise becomes easier to perform for the intended number of repetitions [3]."
+      ]
+    },
+    {
+      heading: "How to Progress After the Four Weeks",
+      paragraphs: [
+        "Completing this programme gives you a foundation for continuing strength training. You do not need to replace the entire routine immediately. Keeping the same exercises for another training block can help you measure progress more consistently.",
+        "You can progress by increasing repetitions within your chosen range, adding a set to selected exercises or using a slightly heavier dumbbell. Change one variable at a time so that you can assess whether the adjustment is manageable.",
+        "For example, if you can complete two sets of 12 goblet squats with stable technique across consecutive sessions, a small increase in resistance may be appropriate. After increasing the weight, return to a lower repetition target and gradually build up again.",
+        "The 2026 ACSM guidance supports individualising resistance training rather than assuming that every person needs the same exercise selection, training volume or progression rate [1]."
+      ]
+    },
+    {
+      heading: "Common Mistakes That Can Slow Your Progress",
+      paragraphs: [
+        "A beginner programme works best when it is challenging but manageable. Avoid turning every session into a test of how much weight you can lift. The aim is to build a repeatable habit and develop reliable exercise technique."
+      ],
+      bullets: [
+        "Increasing weight too quickly: Progress only when you can control the current load.",
+        "Training hard every day: Recovery is an important part of a sustainable programme.",
+        "Skipping warm-ups: Prepare your joints and muscles with light activity and practice repetitions.",
+        "Ignoring exercise technique: Reduce resistance when posture or control deteriorates.",
+        "Doing too many exercises: A small selection of compound movements can cover the major muscle groups.",
+        "Expecting dramatic changes in four weeks: Focus on consistency, confidence and measurable training improvements.",
+        "Ignoring discomfort: Stop movements that cause sharp or persistent pain and seek appropriate advice."
+      ]
+    },
+    {
+      heading: "Health and Safety Considerations",
+      paragraphs: [
+        "This programme is intended for generally healthy adults. If you have not exercised for a long time, begin conservatively and consider professional guidance before starting a new resistance-training routine.",
+        "People with heart disease, high blood pressure, a history of stroke, diabetes with relevant complications, significant joint or back conditions, or other medical concerns should speak with a healthcare professional about suitable exercise intensity and movements. Follow any restrictions or rehabilitation instructions already provided by your care team.",
+        "The American Heart Association advises people recovering from a heart attack or stroke to discuss their exercise programme with their healthcare team before beginning [2].",
+        "Warm up before each session, use stable equipment and keep your workout area free of obstacles. Avoid holding your breath during repetitions. Breathe continuously and do not force a movement through pain.",
+        "Stop exercising if you experience chest pain, faintness, dizziness, unusual breathlessness or concerning palpitations. Seek urgent medical attention for severe or concerning symptoms."
+      ]
+    },
+    {
+      heading: "Final Thoughts: Make Consistency Your Priority",
+      paragraphs: [
+        "A four-week dumbbell programme can help beginners establish a practical strength-training habit without complicated equipment or an excessive number of exercises. Two well-planned full-body sessions each week provide a manageable starting point for learning the main movement patterns.",
+        "Use the first week to practise, the second to build consistency, the third to increase the challenge carefully and the fourth to review your progress. Remember that the schedule is a framework, not a deadline. Repeat a week or reduce the workload if you need more time to adapt.",
+        "The most useful programme is one that fits your life, allows adequate recovery and can be followed consistently. Keep your technique controlled, progress gradually and build your next training block around what you can realistically maintain."
+      ]
+    }
+  ],
+  table: {
+    caption: "Four-week beginner dumbbell training progression",
+    headers: ["Week", "Sets per exercise", "Repetition target", "Priority"],
+    rows: [
+      ["Week 1", "1–2", "Around 8", "Learn correct technique"],
+      ["Week 2", "2", "8–10", "Build consistency"],
+      ["Week 3", "2–3", "10–12", "Increase challenge gradually"],
+      ["Week 4", "2–3", "10–12", "Consolidate and assess progress"]
+    ]
+  },
+  faqs: [
+    {
+      question: "How many days a week should a beginner use dumbbells?",
+      answer: "Two full-body dumbbell sessions per week on non-consecutive days are a practical starting point. This gives beginners time to practise the exercises while allowing recovery between sessions."
+    },
+    {
+      question: "Can beginners build muscle with two workouts per week?",
+      answer: "Yes. Two consistent full-body strength sessions can provide a useful starting point for developing strength and muscle. Results depend on training effort, progression, recovery, nutrition and individual circumstances."
+    },
+    {
+      question: "How long should each dumbbell workout take?",
+      answer: "A beginner full-body session may take approximately 30–45 minutes, including a warm-up, exercise sets and rest periods. The actual duration depends on your pace and recovery needs."
+    },
+    {
+      question: "Should I increase dumbbell weight every week?",
+      answer: "No. Increase resistance only when you can complete your planned repetitions with good technique and adequate control. You can also progress by adding repetitions or sets gradually."
+    },
+    {
+      question: "Can I follow this workout plan at home?",
+      answer: "Yes. The programme uses dumbbell exercises that can be performed at home with a clear workout area and a stable chair or bench for support where needed."
+    },
+    {
+      question: "What if I miss a workout during the four weeks?",
+      answer: "Simply resume the schedule when you can. Avoid doubling up sessions to compensate for missed workouts. Consistency over time matters more than following every date perfectly."
+    },
+    {
+      question: "Should I feel sore after every dumbbell workout?",
+      answer: "No. Muscle soreness is not required for strength progress. You may experience some temporary muscle discomfort when beginning a new routine, but persistent pain or significant discomfort should not be ignored."
+    },
+    {
+      question: "What should I do after completing the four-week programme?",
+      answer: "You can repeat the routine with slightly more resistance or a carefully adjusted number of sets, provided your technique and recovery are good. You can also move to a more advanced programme once the exercises feel familiar."
+    },
+    {
+      question: "Can I do cardio on the days between dumbbell workouts?",
+      answer: "Yes. Walking, cycling and other comfortable aerobic activities can complement strength training. Adjust their intensity if they interfere with your recovery."
+    }
+  ]
+},
+{
+  slug: "how-to-warm-up-before-strength-training",
+  title: "How to Warm Up Before Strength Training: A Beginner's Guide to Safer Workouts",
+  seoTitle: "How to Warm Up Before Strength Training: Beginner Guide",
+  seoDescription: "Learn how to warm up before strength training with simple cardio, mobility drills and lighter practice sets. Follow this practical beginner-friendly routine.",
+  excerpt: "A good warm-up prepares you for strength training by gradually increasing activity and helping you practise the movements ahead. Learn what to include, how long to warm up and which mistakes to avoid.",
+  category: "Strength Training",
+  readTime: "9 min read",
+  publishedAt: "2027-01-02",
+  updatedAt: "2027-01-02",
+  author: "Muhammad Yousaf",
+  imageUrl: "/images/how-to-warm-up-before-strength-training.jpg",
+  imageAlt: "Adult performing controlled warm-up movements before a dumbbell strength-training workout at home.",
+  sources: [
+    {
+      label: "American Heart Association – Warm Up, Cool Down",
+      url: "https://www.heart.org/en/healthy-living/fitness/fitness-basics/warm-up-cool-down"
+    },
+    {
+      label: "NHS – Exercise and Physical Activity",
+      url: "https://www.nhs.uk/live-well/exercise/"
+    },
+    {
+      label: "American College of Sports Medicine – Resistance Training Guidelines Update 2026",
+      url: "https://acsm.org/resistance-training-guidelines-update-2026/"
+    },
+    {
+      label: "Mayo Clinic – Fitness: Tips for Staying Motivated",
+      url: "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/fitness/art-20048269"
+    },
+    {
+      label: "NHS – Strength and Flexibility Exercises",
+      url: "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/"
+    }
+  ],
+  sections: [
+    {
+      heading: "Why Warming Up Matters Before Strength Training",
+      paragraphs: [
+        "Starting a strength workout immediately with heavy dumbbells or demanding exercises is not the best approach, particularly if you have been sitting for several hours. A warm-up gives your body an opportunity to move gradually from rest towards the demands of exercise.",
+        "A suitable warm-up usually combines light aerobic activity, controlled mobility movements and practice repetitions of the exercises you plan to perform. These activities gradually increase your activity level and allow you to become familiar with the movements before adding more resistance.",
+        "Warming up is also an opportunity to assess how you feel on that particular day. You may notice stiffness, unusual discomfort or fatigue that suggests you should modify your planned workout.",
+        "A warm-up should prepare you for training rather than exhaust you. The American Heart Association recommends gradually increasing exercise intensity during the warm-up and gradually reducing it during the cool-down [1]."
+      ]
+    },
+    {
+      heading: "How Long Should a Strength-Training Warm-Up Take?",
+      paragraphs: [
+        "For many beginner strength sessions, a warm-up of approximately 5–10 minutes is a reasonable starting point. The appropriate duration depends on your planned workout, the temperature, your current activity level and how your body feels.",
+        "A short full-body workout with light dumbbells may require a relatively brief preparation period. A session involving heavier lower-body exercises or more demanding movements may benefit from additional preparation and lighter practice sets.",
+        "You do not need to follow a complicated warm-up routine. Choose a few movements that gradually increase activity and prepare the muscles and joints involved in your main exercises.",
+        "If you still feel stiff or unprepared after the initial warm-up, take a little longer. If you become tired before starting your workout, reduce the intensity of your warm-up."
+      ],
+      table: {
+        caption: "Example warm-up structure",
+        headers: ["Stage", "Approximate duration", "Purpose"],
+        rows: [
+          ["Light cardio", "2–3 minutes", "Gradually increase activity"],
+          ["Dynamic mobility", "2–3 minutes", "Move the joints through comfortable ranges"],
+          ["Movement practice", "2–3 minutes", "Rehearse the main exercise patterns"],
+          ["Lighter practice sets", "1–2 minutes or as needed", "Prepare for the planned resistance"]
+        ]
+      }
+    },
+    {
+      heading: "Step 1: Start with Light Cardio",
+      paragraphs: [
+        "Begin with a few minutes of comfortable movement. The goal is to gradually increase your activity level without creating fatigue before the strength session begins.",
+        "You can choose an activity that suits your available space and fitness level. Walking around your home, marching in place or using a stationary bike are practical options.",
+        "Keep the intensity comfortable. You should feel more active, but you should not be breathing heavily or struggling to continue."
+      ],
+      bullets: [
+        "March in place for 2–3 minutes.",
+        "Walk at a comfortable pace if you have enough space.",
+        "Use a stationary bike at an easy resistance if available.",
+        "Avoid starting with fast sprints or intense jumping exercises.",
+        "Choose low-impact movement if high-impact activity is uncomfortable."
+      ]
+    },
+    {
+      heading: "Step 2: Use Dynamic Mobility Movements",
+      paragraphs: [
+        "After light cardio, include a few controlled movements that prepare the areas you will use during your workout. Dynamic mobility involves moving through comfortable ranges rather than holding a long static stretch.",
+        "The aim is not to force extra flexibility. Move smoothly, avoid bouncing and stop within a range that feels comfortable."
+      ],
+      bullets: [
+        "Arm circles: Make small, controlled circles with your arms, gradually increasing their size if comfortable.",
+        "Shoulder rolls: Gently roll your shoulders forwards and backwards.",
+        "Hip circles: Stand steadily and make small circles with your hips.",
+        "Leg swings: Hold a stable support and gently swing one leg forwards and backwards within a comfortable range.",
+        "Ankle movements: Lift one foot slightly and move the ankle through a controlled range.",
+        "Torso rotations: Rotate your upper body gently from side to side without forcing your lower back."
+      ]
+    },
+    {
+      heading: "Step 3: Practise the Main Movement Patterns",
+      paragraphs: [
+        "The next stage is to rehearse the movements you will use during the strength workout. This helps you focus on balance, posture and coordination before adding external resistance.",
+        "Choose two or three movements that match your planned session. If you are training your legs, practise squats and hip hinges. If your session includes upper-body exercises, include controlled arm movements and light pressing or rowing practice."
+      ],
+      bullets: [
+        "Bodyweight squats: Perform 8–10 comfortable repetitions.",
+        "Hip hinges: Practise pushing your hips backwards while keeping your back controlled.",
+        "Wall push-ups: Perform 8–10 easy repetitions to rehearse a pushing movement.",
+        "Standing arm raises: Raise and lower your arms smoothly to prepare for shoulder exercises.",
+        "Shoulder blade movements: Gently move your shoulder blades forwards and backwards."
+      ]
+    },
+    {
+      heading: "Step 4: Perform Lighter Practice Sets",
+      paragraphs: [
+        "If your workout includes dumbbell exercises, use lighter resistance or bodyweight versions before beginning your working sets. These practice repetitions help you rehearse the exercise with the equipment and movement pattern you intend to use.",
+        "For example, before performing goblet squats with your usual training weight, complete a few bodyweight squats or a light set. Before a shoulder press, practise the movement with very light dumbbells or no weight.",
+        "You do not need multiple warm-up sets for every exercise in a short beginner session. The amount of preparation should reflect the difficulty of the movement and the resistance you plan to use."
+      ],
+      table: {
+        caption: "Examples of exercise-specific warm-up sets",
+        headers: ["Main exercise", "Warm-up practice"],
+        rows: [
+          ["Goblet squat", "5–8 bodyweight squats or a light dumbbell set"],
+          ["Romanian deadlift", "5–8 unloaded hip hinges"],
+          ["Dumbbell floor press", "A few light practice repetitions"],
+          ["One-arm dumbbell row", "A few repetitions with a light dumbbell"],
+          ["Shoulder press", "Light shoulder movements and a lighter practice set"]
+        ]
+      }
+    },
+    {
+      heading: "A Complete 8-Minute Beginner Warm-Up",
+      paragraphs: [
+        "The following routine is a practical example for a general full-body dumbbell workout. Adjust the duration and movements according to your comfort, mobility and planned exercises.",
+        "Move smoothly between activities and avoid rushing. The routine should leave you feeling prepared, not tired."
+      ],
+      table: {
+        caption: "Example 8-minute pre-workout warm-up",
+        headers: ["Time", "Activity", "Instructions"],
+        rows: [
+          ["0:00–2:00", "March in place", "Move at an easy, steady pace"],
+          ["2:00–3:00", "Arm circles and shoulder rolls", "Use controlled, comfortable movements"],
+          ["3:00–4:00", "Hip circles and ankle movements", "Move gently without forcing the range"],
+          ["4:00–5:30", "Bodyweight squats", "Perform 8–10 controlled repetitions"],
+          ["5:30–6:30", "Hip hinges", "Practise the movement without weights"],
+          ["6:30–8:00", "Light exercise practice", "Rehearse the first planned strength exercise"]
+        ]
+      },
+      bullets: [
+        "Use a shorter version if you are already warm and moving comfortably.",
+        "Add extra practice for exercises that feel unfamiliar.",
+        "Avoid turning the warm-up into a high-intensity workout.",
+        "Use stable support when practising movements that challenge your balance."
+      ]
+    },
+    {
+      heading: "Should Your Warm-Up Change for Different Workouts?",
+      paragraphs: [
+        "Yes. A warm-up should reflect the muscles and movement patterns involved in the main workout. A full-body routine may include general movements for the hips, shoulders and trunk, while a more focused session can give extra attention to the areas being trained.",
+        "For a lower-body workout, include comfortable squats, hip hinges and ankle movements. For an upper-body workout, practise shoulder movements, light rows and easy pushing movements.",
+        "If you are preparing for a particularly demanding exercise, such as a heavier squat or press, include one or more lighter practice sets of that exercise before using your planned working weight."
+      ],
+      table: {
+        caption: "Warm-up emphasis for different strength sessions",
+        headers: ["Workout focus", "Useful preparation movements"],
+        rows: [
+          ["Lower body", "Marching, hip circles, bodyweight squats and hip hinges"],
+          ["Upper body", "Arm circles, shoulder rolls, light rows and wall push-ups"],
+          ["Full body", "Light cardio, general mobility, squats, hip hinges and light practice sets"],
+          ["Core", "Gentle torso movements, marching and controlled trunk-stability practice"]
+        ]
+      }
+    },
+    {
+      heading: "Dynamic Stretching vs Static Stretching Before Strength Training",
+      paragraphs: [
+        "Dynamic and static stretching are different activities. Dynamic movements involve controlled motion through a range of movement, while static stretching involves holding a particular position for a period of time.",
+        "For a general strength-training warm-up, dynamic movements are often a convenient way to prepare for the exercises ahead. Examples include arm circles, controlled leg swings and bodyweight squats.",
+        "Static stretching can still have a place in a wider flexibility routine. However, spending a long time holding intense stretches is not necessary as the main preparation for a strength workout.",
+        "If you include static stretches because they are comfortable or part of an individual mobility programme, avoid forcing the position or causing pain. Follow any specific advice from a physiotherapist or healthcare professional."
+      ]
+    },
+    {
+      heading: "Common Warm-Up Mistakes to Avoid",
+      paragraphs: [
+        "A warm-up does not need to be complicated, but a few common mistakes can make it less useful. Keep the preparation targeted, controlled and appropriate for the session."
+      ],
+      bullets: [
+        "Skipping the warm-up entirely: Take a few minutes to prepare before demanding strength exercises.",
+        "Starting too intensely: Avoid exhausting cardio before the main workout.",
+        "Using heavy weights immediately: Begin with lighter practice repetitions when appropriate.",
+        "Holding your breath: Breathe naturally throughout warm-up movements.",
+        "Forcing stretches: Work within comfortable ranges rather than pushing through discomfort.",
+        "Following an unrelated routine: Prepare the muscles and movements involved in your planned session.",
+        "Making the warm-up unnecessarily long: Use enough preparation to feel ready without creating fatigue."
+      ]
+    },
+    {
+      heading: "What to Do After Your Strength Workout",
+      paragraphs: [
+        "After finishing your strength session, take a few minutes to reduce your activity gradually. You can walk slowly, move gently and allow your breathing to return towards normal.",
+        "A cool-down is not a substitute for recovery, but it can provide a comfortable transition from exercise to rest. The American Heart Association recommends gradually reducing activity rather than stopping suddenly after demanding exercise [1].",
+        "You can also include gentle flexibility exercises if they feel comfortable. Avoid forcing a stretch or assuming that soreness must be eliminated through stretching.",
+        "After your session, drink fluids according to your needs, eat balanced meals and allow time before your next demanding strength workout."
+      ]
+    },
+    {
+      heading: "Health and Safety Considerations",
+      paragraphs: [
+        "A warm-up should feel manageable. Stop or modify a movement if it causes sharp pain, unusual joint discomfort or loss of balance. Use a stable surface for support where necessary and keep your workout area free of obstacles.",
+        "If you have heart disease, high blood pressure, a history of stroke, a respiratory condition, a significant joint or back problem, or another medical condition that may affect exercise, speak with a healthcare professional about an appropriate workout and warm-up routine.",
+        "People who are returning to exercise after surgery, an injury or a period of illness should follow the guidance of their healthcare team. A general warm-up routine may need to be adapted to individual restrictions or rehabilitation goals.",
+        "Stop exercising if you experience chest pain, faintness, dizziness, unusual breathlessness or concerning palpitations. Seek urgent medical attention for severe or concerning symptoms. Do not attempt to exercise through these warning signs."
+      ]
+    },
+    {
+      heading: "Final Thoughts: Prepare Well and Train Consistently",
+      paragraphs: [
+        "A useful warm-up does not need to involve complicated drills or a long list of exercises. A few minutes of light cardio, controlled mobility movements and exercise-specific practice can help you prepare for a strength-training session.",
+        "Choose movements that match your workout, increase activity gradually and avoid tiring yourself before the main exercises. As you become more familiar with your routine, you can adjust the warm-up to suit your training needs.",
+        "The best warm-up is one you can perform consistently and comfortably. Make it a simple part of every strength session and use it as an opportunity to prepare both your body and your technique."
+      ]
+    }
+  ],
+  table: {
+    caption: "Quick checklist before starting a strength workout",
+    headers: ["Preparation step", "What to do"],
+    rows: [
+      ["General activity", "Complete 2–3 minutes of comfortable movement"],
+      ["Mobility", "Move the shoulders, hips and ankles through comfortable ranges"],
+      ["Movement practice", "Rehearse the main exercise patterns without heavy resistance"],
+      ["Light practice sets", "Use lighter weights when appropriate"],
+      ["Workout readiness", "Check your space, equipment and physical comfort"]
+    ]
+  },
+  faqs: [
+    {
+      question: "How long should I warm up before lifting weights?",
+      answer: "Around 5–10 minutes is a reasonable starting point for many beginner strength workouts. The ideal duration depends on your planned exercises, activity level and how prepared you feel."
+    },
+    {
+      question: "What is the best warm-up before a dumbbell workout?",
+      answer: "A practical warm-up includes light cardio, controlled mobility movements, bodyweight practice exercises and lighter repetitions of your first planned dumbbell exercise."
+    },
+    {
+      question: "Should I stretch before strength training?",
+      answer: "Dynamic mobility movements are a useful part of many strength-training warm-ups. Static stretching can be included when appropriate, but it does not need to replace general movement and exercise-specific preparation."
+    },
+    {
+      question: "Can I warm up by walking?",
+      answer: "Yes. Comfortable walking or marching in place can be an effective way to begin warming up. Follow it with movements that prepare the muscles and joints involved in your planned workout."
+    },
+    {
+      question: "Do I need warm-up sets before every dumbbell exercise?",
+      answer: "Not necessarily. A lighter practice set is particularly useful before unfamiliar or demanding exercises. You may not need separate warm-up sets for every movement in a short beginner workout."
+    },
+    {
+      question: "Is an eight-minute warm-up enough?",
+      answer: "An eight-minute routine can be sufficient preparation for many beginner sessions, provided it includes suitable movements and leaves you feeling ready. Some workouts or individual needs may require more time."
+    },
+    {
+      question: "Should I warm up before exercising at home?",
+      answer: "Yes. Strength exercises performed at home still place demands on your muscles and joints. A short warm-up is useful whether you train in a gym or at home."
+    },
+    {
+      question: "Should I warm up on rest days?",
+      answer: "You do not need a full strength-training warm-up on a rest day. Gentle walking or mobility activity can be comfortable if you want to remain active, but recovery days should not become additional demanding workouts."
+    }
+  ]
 }
+
 ];
 
 export function getGuideBySlug(slug: string): GuideArticle | undefined {
