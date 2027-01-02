@@ -18,6 +18,7 @@ import {
   Weight,
   ShieldCheck,
   LogOut,
+  Book,
 } from "lucide-react";
 
 import { motion, AnimatePresence } from "framer-motion";
@@ -84,6 +85,11 @@ export default function Navbar() {
       label: "Weight",
       href: "/weight",
       icon: <Weight size={18} />,
+    },
+    {
+     label: "Guides",
+      href: "/guides",
+      icon: <Book size={18} />,
     },
   ];
 
