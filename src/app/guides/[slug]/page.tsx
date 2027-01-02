@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -127,6 +128,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
       }
     : null;
 
+  // Google Structured Data for Breadcrumbs
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -159,22 +161,32 @@ export default async function GuideDetailPage({ params }: PageProps) {
       <main className="relative flex-1 overflow-hidden bg-black pb-20 pt-28 text-white">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(59,130,246,0.15),transparent_30%),radial-gradient(circle_at_bottom_right,rgba(34,197,94,0.15),transparent_30%)]" />
 
+        {/* STRUCTURED DATA */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(articleJsonLd),
+          }}
         />
+
         {faqJsonLd && (
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(faqJsonLd),
+            }}
           />
         )}
+
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(breadcrumbJsonLd),
+          }}
         />
 
         <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          {/* BACK TO GUIDES */}
           <Link
             href="/guides"
             className="mb-6 inline-flex items-center gap-2 text-sm text-gray-400 transition hover:text-green-400"
@@ -183,6 +195,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
             Back to Guides
           </Link>
 
+          {/* ARTICLE HEADER */}
           <header className="mb-8">
             <span className="inline-flex rounded-full border border-blue-500/20 bg-white/5 px-4 py-1.5 text-xs font-medium uppercase tracking-wider text-green-400">
               {article.category}
@@ -204,10 +217,12 @@ export default async function GuideDetailPage({ params }: PageProps) {
                 <User className="h-4 w-4 text-cyan-400" />
                 {article.author}
               </Link>
+
               <span className="inline-flex items-center gap-1.5">
                 <Clock className="h-4 w-4 text-green-400" />
                 {article.readTime}
               </span>
+
               <span>Published: {article.publishedAt}</span>
               <span>Updated: {article.updatedAt}</span>
             </div>
@@ -228,16 +243,19 @@ export default async function GuideDetailPage({ params }: PageProps) {
           )}
 
           <article className="space-y-8 rounded-3xl border border-blue-500/20 bg-white/5 p-6 text-gray-300 backdrop-blur-xl sm:p-10">
+
             {/* CONTENT SECTIONS */}
-            {article.sections.map((section) => (
+            {article.sections.map((section, sectionIndex) => (
               <section
-                key={section.heading}
+                key={`${section.heading}-${sectionIndex}`}
                 className="space-y-3 border-b border-blue-500/10 pb-6 last:border-b-0 last:pb-0"
               >
                 <h2 className="text-xl font-bold text-white sm:text-2xl">
                   {section.heading}
                 </h2>
-                {section.paragraphs.map((paragraph, index) => (
+
+                {/* PARAGRAPHS */}
+                {section.paragraphs?.map((paragraph, index) => (
                   <p
                     key={index}
                     className="text-sm leading-7 text-gray-300 sm:text-base"
@@ -245,32 +263,84 @@ export default async function GuideDetailPage({ params }: PageProps) {
                     {paragraph}
                   </p>
                 ))}
-                {section.bullets && (
+
+                {/* BULLET POINTS */}
+                {section.bullets && section.bullets.length > 0 && (
                   <ul className="list-disc space-y-2 pl-5 text-sm leading-7 text-gray-300 sm:text-base">
-                    {section.bullets.map((bullet, idx) => (
-                      <li key={idx}>{bullet}</li>
+                    {section.bullets.map((bullet, index) => (
+                      <li key={index}>{bullet}</li>
                     ))}
                   </ul>
+                )}
+
+                {/* SECTION-LEVEL TABLE */}
+                {section.table && (
+                  <div className="mt-5 space-y-3">
+                    <div className="flex items-center gap-2">
+                      <Table className="h-5 w-5 text-green-400" />
+
+                      <h3 className="text-lg font-bold text-white">
+                        {section.table.caption || "Key Reference Data"}
+                      </h3>
+                    </div>
+
+                    <div className="overflow-x-auto rounded-2xl border border-blue-500/20 bg-black/40">
+                      <table className="w-full border-collapse text-left text-sm">
+                        <thead>
+                          <tr className="border-b border-blue-500/20 bg-white/5">
+                            {section.table.headers.map((header, index) => (
+                              <th
+                                key={index}
+                                className="px-4 py-3.5 font-semibold text-white"
+                              >
+                                {header}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+
+                        <tbody className="divide-y divide-blue-500/10">
+                          {section.table.rows.map((row, rowIndex) => (
+                            <tr
+                              key={rowIndex}
+                              className="transition hover:bg-white/5"
+                            >
+                              {row.map((cell, cellIndex) => (
+                                <td
+                                  key={cellIndex}
+                                  className="px-4 py-3 text-gray-300"
+                                >
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
                 )}
               </section>
             ))}
 
-            {/* DATA TABLE */}
+            {/* ARTICLE-LEVEL DATA TABLE */}
             {article.table && (
               <section className="space-y-3 border-t border-blue-500/10 pt-6">
                 <div className="flex items-center gap-2">
                   <Table className="h-5 w-5 text-green-400" />
+
                   <h2 className="text-xl font-bold text-white sm:text-2xl">
                     {article.table.caption || "Key Reference Data"}
                   </h2>
                 </div>
+
                 <div className="overflow-x-auto rounded-2xl border border-blue-500/20 bg-black/40">
                   <table className="w-full border-collapse text-left text-sm">
                     <thead>
                       <tr className="border-b border-blue-500/20 bg-white/5">
-                        {article.table.headers.map((header, idx) => (
+                        {article.table.headers.map((header, index) => (
                           <th
-                            key={idx}
+                            key={index}
                             className="px-4 py-3.5 font-semibold text-white"
                           >
                             {header}
@@ -278,14 +348,18 @@ export default async function GuideDetailPage({ params }: PageProps) {
                         ))}
                       </tr>
                     </thead>
+
                     <tbody className="divide-y divide-blue-500/10">
-                      {article.table.rows.map((row, rowIdx) => (
+                      {article.table.rows.map((row, rowIndex) => (
                         <tr
-                          key={rowIdx}
+                          key={rowIndex}
                           className="transition hover:bg-white/5"
                         >
-                          {row.map((cell, cellIdx) => (
-                            <td key={cellIdx} className="px-4 py-3 text-gray-300">
+                          {row.map((cell, cellIndex) => (
+                            <td
+                              key={cellIndex}
+                              className="px-4 py-3 text-gray-300"
+                            >
                               {cell}
                             </td>
                           ))}
@@ -303,15 +377,18 @@ export default async function GuideDetailPage({ params }: PageProps) {
                 <div className="flex flex-wrap items-center justify-between gap-4">
                   <div className="flex items-start gap-3">
                     <Calculator className="mt-0.5 h-5 w-5 text-green-400" />
+
                     <div>
                       <p className="font-semibold text-white">
                         Try the Related Free Tool
                       </p>
+
                       <p className="mt-1 text-sm text-gray-400">
                         {article.relatedCalculator.note}
                       </p>
                     </div>
                   </div>
+
                   <Link
                     href={article.relatedCalculator.href}
                     className="inline-flex items-center gap-1.5 rounded-full bg-linear-to-r from-blue-600 to-green-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
@@ -323,24 +400,27 @@ export default async function GuideDetailPage({ params }: PageProps) {
               </div>
             )}
 
-            {/* FAQS SECTION */}
+            {/* FAQ SECTION */}
             {article.faqs && article.faqs.length > 0 && (
               <section className="space-y-4 border-t border-blue-500/10 pt-6">
                 <div className="flex items-center gap-2">
                   <HelpCircle className="h-5 w-5 text-cyan-400" />
+
                   <h2 className="text-xl font-bold text-white sm:text-2xl">
                     Frequently Asked Questions
                   </h2>
                 </div>
+
                 <div className="space-y-4">
-                  {article.faqs.map((faq, idx) => (
+                  {article.faqs.map((faq, index) => (
                     <div
-                      key={idx}
+                      key={index}
                       className="rounded-2xl border border-blue-500/20 bg-black/30 p-4 sm:p-5"
                     >
                       <h3 className="font-semibold text-white sm:text-base">
                         {faq.question}
                       </h3>
+
                       <p className="mt-2 text-sm leading-6 text-gray-300">
                         {faq.answer}
                       </p>
@@ -356,10 +436,12 @@ export default async function GuideDetailPage({ params }: PageProps) {
                 <p className="font-semibold uppercase tracking-wider text-gray-300">
                   Sources &amp; Further Reading
                 </p>
+
                 <p className="mt-1 text-gray-500">
                   Sources are general public-health or sports-science references
                   and do not constitute individualized medical advice.
                 </p>
+
                 <ul className="mt-2 space-y-1">
                   {article.sources.map((src) => (
                     <li key={src.url}>
@@ -382,12 +464,16 @@ export default async function GuideDetailPage({ params }: PageProps) {
               <p className="font-semibold text-white">
                 Written by {article.author}
               </p>
+
               <p className="mt-1">
                 Independent web developer and educator—not a physician,
                 registered dietitian, or licensed medical professional. This
                 guide is for general educational purposes only and is not
                 medical advice. Read more on our{" "}
-                <Link href="/about" className="text-cyan-400 hover:underline">
+                <Link
+                  href="/about"
+                  className="text-cyan-400 hover:underline"
+                >
                   About
                 </Link>
                 ,{" "}
