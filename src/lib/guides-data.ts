@@ -7708,7 +7708,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       answer: "You do not need a full strength-training warm-up on a rest day. Gentle walking or mobility activity can be comfortable if you want to remain active, but recovery days should not become additional demanding workouts."
     }
   ]
-}
+},
 
 ];
 
