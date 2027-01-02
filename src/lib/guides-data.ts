@@ -22,8 +22,13 @@ export type GuideArticle = {
   }>;
   sections: Array<{
     heading: string;
-    paragraphs: string[];
+    paragraphs?: string[];
     bullets?: string[];
+    table?: {
+      caption?: string;
+      headers: string[];
+      rows: string[][];
+    };
   }>;
   // Rich features for AdSense / SEO depth:
   table?: {
@@ -5755,7 +5760,8 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       paragraphs: [
         "A weekly schedule helps you balance exercise and recovery. You do not need to perform the full workout every day. In fact, allowing recovery between more demanding strength sessions can help you maintain a consistent routine.",
         "The NHS recommends that adults work towards at least 150 minutes of moderate-intensity activity each week, alongside muscle-strengthening activities on at least two days [1]. Your individual starting point may be lower, particularly if you have been inactive. Build your activity gradually rather than trying to reach the full target immediately."
-      ],
+      ,
+        "This is an example rather than a compulsory programme. Adjust the days and duration around your work, energy levels and recovery. If you are new to exercise, begin with shorter sessions and fewer workout days. Walking, cycling and other suitable activities can contribute to your weekly aerobic activity."],
       table: {
         caption: "Example weekly apartment-friendly activity schedule",
         headers: ["Day", "Activity", "Suggested duration"],
@@ -5769,9 +5775,6 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
           ["Sunday", "Rest and recovery", "As needed"],
         ],
       },
-      paragraphs: [
-        "This is an example rather than a compulsory programme. Adjust the days and duration around your work, energy levels and recovery. If you are new to exercise, begin with shorter sessions and fewer workout days. Walking, cycling and other suitable activities can contribute to your weekly aerobic activity."
-      ]
     },
     {
       heading: "How to Make No-Jumping Exercises More Challenging",
@@ -6090,7 +6093,9 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         "You do not need to practise push-ups every day to improve. Two or three focused sessions per week can provide a practical starting structure for many beginners, with recovery time between demanding sessions.",
         "Choose the variation that matches your current ability. If you can perform controlled incline push-ups but struggle with knee or full push-ups, keep practising the incline version while gradually lowering the support height.",
         "The following plan gives you a simple way to organise your sessions. It is a starting example, not a requirement to reach a particular repetition target by a fixed date."
-      ],
+      ,
+        "You do not have to move to the next variation after a certain number of days. Continue practising your current level until you can complete the repetitions with steady technique and without excessive fatigue. Then make a small increase in difficulty.",
+        "Leave some effort in reserve rather than taking every set to complete failure. Rest for around 60–120 seconds between sets, or longer if needed to recover your technique and breathing."],
       table: {
         caption: "Example beginner push-up training structure",
         headers: ["Training stage", "Exercise", "Sets", "Repetitions"],
@@ -6101,10 +6106,6 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
           ["Working towards full push-ups", "Full push-up", "2–3", "3–6"],
         ],
       },
-      paragraphs: [
-        "You do not have to move to the next variation after a certain number of days. Continue practising your current level until you can complete the repetitions with steady technique and without excessive fatigue. Then make a small increase in difficulty.",
-        "Leave some effort in reserve rather than taking every set to complete failure. Rest for around 60–120 seconds between sets, or longer if needed to recover your technique and breathing."
-      ]
     },
     {
       heading: "How to Know When You Are Ready to Progress",
@@ -6418,7 +6419,9 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       paragraphs: [
         "The following example shows how a beginner might organise a basic full-body dumbbell session. It is not a fixed weight prescription. Choose the resistance for each exercise individually using the repetition and technique tests described earlier.",
         "Begin with one or two sets of each exercise. If you are new to strength training, prioritise learning the movements before adding more sets or resistance. Rest between sets until you feel ready to perform the next exercise with good control."
-      ],
+      ,
+        "You do not need to use the same weight for every exercise. Select a suitable resistance for each movement, and leave enough energy to complete the session safely.",
+        "For many beginners, two or three full-body strength sessions per week can be a practical routine. Allow recovery between sessions that train the same muscle groups. The American Heart Association and Mayo Clinic provide further guidance on resistance-training frequency, technique and recovery [2][3]."],
       table: {
         caption: "Example full-body dumbbell workout for beginners",
         headers: ["Exercise", "Sets", "Suggested repetitions", "Training focus"],
@@ -6431,10 +6434,6 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
           ["Dumbbell bicep curl", "1–2", "10–12", "Biceps"],
         ],
       },
-      paragraphs: [
-        "You do not need to use the same weight for every exercise. Select a suitable resistance for each movement, and leave enough energy to complete the session safely.",
-        "For many beginners, two or three full-body strength sessions per week can be a practical routine. Allow recovery between sessions that train the same muscle groups. The American Heart Association and Mayo Clinic provide further guidance on resistance-training frequency, technique and recovery [2][3]."
-      ]
     },
     {
       heading: "Common Mistakes When Choosing Dumbbell Weights",
@@ -6701,7 +6700,9 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         "You can now combine the five movement patterns into one simple workout. The following routine uses a squat, hip hinge, push, pull and core exercise to cover the main areas of a full-body strength session.",
         "Start with one or two sets of each exercise if you are new to training. As your technique and fitness improve, you can gradually work towards two or three sets where appropriate.",
         "Select resistance that allows controlled repetitions. You should feel that the final repetitions require effort, but you should not need to swing weights, change your posture or rush through the movement."
-      ],
+      ,
+        "This is a general beginner example rather than a fixed prescription. Use an easier variation when necessary, and adjust the number of sets and repetitions according to your current ability.",
+        "Rest between sets until you feel ready to perform the next set with good technique. Many beginners find that approximately 60–120 seconds is a useful starting range, although some exercises or individuals may require longer recovery."],
       table: {
         caption: "Beginner full-body home workout",
         headers: ["Exercise", "Movement pattern", "Sets", "Repetitions"],
@@ -6713,10 +6714,6 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
           ["Bird dog", "Core stability", "2", "8–10 per side"],
         ],
       },
-      paragraphs: [
-        "This is a general beginner example rather than a fixed prescription. Use an easier variation when necessary, and adjust the number of sets and repetitions according to your current ability.",
-        "Rest between sets until you feel ready to perform the next set with good technique. Many beginners find that approximately 60–120 seconds is a useful starting range, although some exercises or individuals may require longer recovery."
-      ]
     },
     {
       heading: "How to Structure Your Weekly Workout Schedule",
@@ -6724,7 +6721,8 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         "A balanced workout needs a sensible schedule as well as suitable exercises. Training every day is not necessary for beginners, and performing demanding full-body sessions without sufficient recovery can make it harder to maintain consistent training quality.",
         "Two or three full-body strength sessions per week can be a practical structure for many adults. Schedule recovery days between challenging sessions and use those days for walking, comfortable cycling, mobility work or rest.",
         "The NHS recommends strengthening all major muscle groups on at least two days each week. Adults should also aim for at least 150 minutes of moderate-intensity aerobic activity weekly, or an equivalent amount of other activity [1]. Strength training and aerobic exercise contribute different benefits, so include both where possible."
-      ],
+      ,
+        "If you prefer three strength sessions, you could train on Monday, Wednesday and Friday, provided the sessions are appropriate for your ability and you recover adequately. You can also begin with two sessions and add another later if it fits your schedule."],
       table: {
         caption: "Example weekly full-body home workout schedule",
         headers: ["Day", "Activity", "Purpose"],
@@ -6738,9 +6736,6 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
           ["Sunday", "Rest", "Recovery"],
         ],
       },
-      paragraphs: [
-        "If you prefer three strength sessions, you could train on Monday, Wednesday and Friday, provided the sessions are appropriate for your ability and you recover adequately. You can also begin with two sessions and add another later if it fits your schedule."
-      ]
     },
     {
       heading: "How to Make Your Home Workout More Challenging",
