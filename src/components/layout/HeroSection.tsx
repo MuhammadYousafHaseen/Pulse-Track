@@ -1,9 +1,11 @@
+
 "use client";
 
 import Link from "next/link";
 import { motion } from "framer-motion";
 
 import { Button } from "@/components/ui/button";
+import { GUIDE_ARTICLES } from "@/lib/guides-data";
 
 import {
   ArrowRight,
@@ -13,6 +15,8 @@ import {
 } from "lucide-react";
 
 export default function HeroSection() {
+  const totalGuides = GUIDE_ARTICLES.length;
+
   return (
     <section className="relative overflow-hidden bg-black pb-24 pt-36 text-white">
       {/* BACKGROUND */}
@@ -68,16 +72,22 @@ export default function HeroSection() {
             </Link>
           </div>
 
-          {/* VERIFIABLE FACT HIGHLIGHTS */}
+          {/* DYNAMIC FACT HIGHLIGHTS */}
           <div className="mt-14 flex flex-wrap justify-center gap-8 sm:gap-12">
             <div className="text-center">
-              <h3 className="text-3xl font-bold text-green-400">28</h3>
-              <p className="text-sm text-gray-400">Educational Guides</p>
+              <h3 className="text-3xl font-bold text-green-400">
+                {totalGuides}
+              </h3>
+              <p className="text-sm text-gray-400">
+                Educational Guides
+              </p>
             </div>
 
             <div className="text-center">
               <h3 className="text-3xl font-bold text-cyan-400">4</h3>
-              <p className="text-sm text-gray-400">Free Calculators</p>
+              <p className="text-sm text-gray-400">
+                Free Calculators
+              </p>
             </div>
 
             <div className="text-center">
